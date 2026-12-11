@@ -587,3 +587,34 @@
 - **Mutasi 1–44 ([`mutations/mutation-summary.md`](../out/review/p4g/mutations/mutation-summary.md)):** **44/44 mutasi tertangkap** (0 panggilan Gemini).
 - **Verifikasi ([`verify.txt`](../out/review/p4g/verify.txt)):** `npm run verify` lolos (`generate:kit-api` 85 item, `tsc` 0 error, **24 test files / 104 tests passed**, `check:size OK` 159 berkas).
 - **Statistik Panggilan Gemini ([`stats.md`](../out/review/p4g/stats.md)):** 70 panggilan total di fase P4G (termasuk run kuota 2026-11-24 & diagnosis `S2` multi-sumber) + 1 panggilan demo suntingan; run final `S7`–`S12` memakai 2 panggilan.
+
+
+---
+
+## Fase P5 — Antarmuka Web: Wizard, Panel Fakta, dan Preview Langsung (`docs/P5-UI.md`)
+
+- **Status:** **PARTIAL** (Bagian A Spike Player, Bagian B Server Tipis, Bagian C 6 Layar, `npm run verify`, `npm run build`, dan `npm run e2e` termasuk Uji Negatif U1–U12 semuanya lolos; Run Nyata UI `p5-mesin4tak-ui` berhenti di **S8/S9** setelah mencapai batas 25 panggilan Gemini)
+- **Branch:** `phase/p5-ui` (tag awal `p5-start`, setelah merge `phase/p4g-script-clarity` ke `main` dengan tag `p4g-done`)
+- **Tanggal:** 2026-12-11
+
+### Apa yang Selesai & Terverifikasi
+1. **Bagian A — Spike Player (`/dev/player`, `next.config.ts`):**
+   - Next.js 16 (App Router, `--webpack`), Tailwind CSS, dan `@remotion/player@4.0.545` terpasang; lisensi dicatat di [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+   - Alias webpack mematok **satu salinan** `react`, `react-dom`, `three`, `@react-three/fiber`, `remotion`, `@remotion/three` (0 "Invalid hook call", 0 "multiple instances of Three.js").
+   - [`player-hud-check.md`](../out/review/p5/player-hud-check.md): 3 screenshot ([awal](../out/review/p5/player-frame-0.png), [tengah](../out/review/p5/player-frame-720.png), [akhir](../out/review/p5/player-frame-1430.png)) memutar `AssembledProject` `p2-mesin4tak` dengan angka HUD `"Sudut Poros Engkol"` di DOM cocok terhadap `telemetry-samples.json` (`0°`, `407°`, `686°`, selisih `< 0.25°`).
+2. **Bagian B — Lapisan Server Tipis (`src/server/`, `src/app/api/`):**
+   - [`paths.ts`](../src/server/paths.ts): validasi ID `^[a-z0-9][a-z0-9-]{0,63}$`, whitelist ekstensi berkas & folder `projects/<id>/`, tolak host non-`127.0.0.1`.
+   - [`jobs.ts`](../src/server/jobs.ts): runner `mgs` tanpa `shell: true`, `job.json`/`job.log`, kunci 1 job per proyek (`409`), deteksi `interrupted` saat server restart, dan `taskkill /T /F` untuk batal.
+   - [`projects.ts`](../src/server/projects.ts) + 8 API route (termasuk HTTP Range `206` untuk `.mp4`/`.mp3`, `/edit` via `editScriptSentences`, `/approve` via `validateGate1Approval`).
+   - Mode tiruan `MGS_LLM=mock` di [`client.ts`](../src/core/llm/client.ts) + [`mock-fixtures.ts`](../src/core/llm/mock-fixtures.ts); dukungan `--scene` di [`p3b.ts`](../src/cli/p3b.ts) & `GENERATED_COMPOSITIONS` di [`scene-registry.ts`](../src/core/stages/scene-registry.ts).
+3. **Bagian C — Enam Layar (`src/components/`, `src/app/`):**
+   - Beranda (`HomeScreen`), Mulai (`StartScreen`), Ide (`IdeateScreen`), Naskah & Fakta (`ScriptFactScreen`), Storyboard & Preview (`StoryboardPreviewScreen` + `PreviewPlayer` dengan `SceneErrorBoundary`), Render & Hasil (`RenderResultScreen`), Pengaturan (`SettingsScreen`), Stepper + pengalihan step 4 → step 3 sebelum G1, serta dialog konfirmasi LLM (`LlmConfirmDialog`).
+4. **Bagian D (Smoke & Uji Negatif U1–U12):**
+   - `npm run verify` ([`verify.txt`](../out/review/p5/verify.txt)): `tsc` 0 error, **24 test files / 104 tests passed** (termasuk `moduleBoundary`), `check:size OK` (185 berkas).
+   - `npm run e2e` ([`e2e-report.txt`](../out/review/p5/e2e-report.txt)): **2/2 suite lulus** (`studio.spec.ts` seluruh 6 layar + `negative.spec.ts` **U1–U12** di [`negative-tests.md`](../out/review/p5/negative-tests.md)).
+   - Screenshot seluruh layar & kondisi di [`out/review/p5/`](../out/review/p5/).
+
+### Yang Belum & Alasan (Run Nyata UI `p5-mesin4tak-ui`)
+- **Run nyata lewat UI (`scripts/run-p5-real-ui.ts`)** berjalan dari nol (`Step 1` → `Step 2` → `Step 3` riset/naskah/approve → `Step 4` S5–S9) dengan **26 panggilan Gemini** ([`stats.md`](../out/review/p5/stats.md): `S1:1, S2:6, S3:2, S4:2, S6:1, S7:7, S8:5, S9:2`) dan berhenti di **S8/S9**:
+  - `S1`, `S2`, `S3` lolos `S9`, sedangkan `S4` gagal `KIT_FAULT: VIS_ARROW_DIRECTION_MISMATCH (14/15 frame = 93.3% < 95%)` pada titik balik `f64`.
+  - Karena batas run nyata `≤ 25` panggilan sudah tercapai/terlewati 1 panggilan (meski batas fase `≤ 40` masih aman), run dihentikan sebelum `S10–S12` (`final.mp4` belum dihasilkan dari `p5-mesin4tak-ui`). Log lengkap ada di [`job.log`](../out/review/p5/job.log).
