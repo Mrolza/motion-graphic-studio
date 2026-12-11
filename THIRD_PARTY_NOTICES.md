@@ -1,7 +1,9 @@
 # Third-Party Notices — Motion-Graphic Studio
 
 ## NPM Dependencies
-- **Remotion (`remotion`, `@remotion/cli`, `@remotion/bundler`, `@remotion/renderer`, `@remotion/three`)**: Remotion License (free for individuals and companies with ≤ 3 employees).
+- **Remotion (`remotion`, `@remotion/cli`, `@remotion/bundler`, `@remotion/renderer`, `@remotion/player`, `@remotion/three`)**: Remotion License (free for individuals and companies with ≤ 3 employees).
+- **Next.js (`next`), Tailwind CSS (`tailwindcss`, `@tailwindcss/postcss`)**: MIT License.
+- **Playwright (`@playwright/test`)**: Apache-2.0 License.
 - **Three.js (`three`), `@react-three/fiber`, `react`, `react-dom`**: MIT License.
 - **`@google/genai`, `zod`, `vitest`, `typescript`, `tsx`**: MIT / Apache-2.0 License.
 - **`msedge-tts`**: MIT License.
