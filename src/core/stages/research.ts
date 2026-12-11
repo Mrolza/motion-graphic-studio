@@ -51,8 +51,8 @@ async function extractClaimsFromSources(params: {
   const { topic, concept, sources, projectDir, onCall } = params;
   const totalChars = sources.reduce((sum, s) => sum + s.text.length, 0);
   const batches: WikipediaSource[][] =
-    totalChars > 32_000 && sources.length > 1
-      ? [sources.slice(0, Math.ceil(sources.length / 2)), sources.slice(Math.ceil(sources.length / 2))]
+    totalChars > 32_000 && sources.length >= 2
+      ? [[sources[0]!], [sources[1]!], ...(sources.length > 2 ? [sources.slice(2)] : [])]
       : [sources];
 
   const systemInstruction = `Anda adalah ekstraktor fakta ketat. Tugas Anda menilai relevansi tiap sumber terhadap pertanyaan topik dan mengekstrak klaim faktual.
@@ -63,14 +63,14 @@ ATURAN MUTLAK:
 4. "kind" WAJIB salah satu dari: "fact", "estimate", "hypothetical", "interpretation".
 5. Jika klaim menyebut angka penting, isi "value" (angka murni) dan "unit". Jika tidak ada, hilangkan (jangan null).
 6. Isi "supports_core_claim_indices" (array indeks 0-based core_claims yang didukung klaim ini).
-7. Jika konsep memiliki "key_steps", untuk setiap klaim yang menjelaskan satu langkah khusus, isi "step_id" persis sesuai nama langkahnya (mis. "Hisap", "Kompresi", "Usaha", "Buang"). Jangan isi step_id untuk klaim daftar yang merangkum >= 3 langkah sekaligus.
-8. Selalu ekstrak minimal 4 klaim faktual penting dengan format PERSIS: { "source_evaluations": [{ "source_id": "S1", "relevance": "relevant", "reason": "..." }], "claims": [{ "text": "...", "kind": "fact", "step_id": "Hisap", "source_id": "S1", "quote": "Kalimat utuh persis dari sumber.", "supports_core_claim_indices": [0] }] }.`;
+7. Jika konsep memiliki "key_steps", untuk setiap klaim yang menjelaskan satu langkah khusus, isi "step_id" persis sesuai nama langkahnya (mis. "Hisap", "Kompresi", "Usaha", "Buang"). Jangan isi step_id untuk klaim daftar yang merangkum >= 3 langkah sekaligus. Jika beberapa sumber berbeda (mis. S1, S2, S4) sama-sama menjelaskan sebuah langkah, ekstrak kandidat dari MASING-MASING sumber agar kutipan terbaik yang dipilih.
+8. Ekstrak klaim faktual penting dari **SETIAP sumber relevan** dalam batch (jangan hanya dari sumber pertama), minimal 4 klaim total, dengan format PERSIS: { "source_evaluations": [{ "source_id": "S1", "relevance": "relevant", "reason": "..." }], "claims": [{ "text": "...", "kind": "fact", "step_id": "Hisap", "source_id": "S1", "quote": "Kalimat utuh persis dari sumber.", "supports_core_claim_indices": [0] }] }.`;
 
   const rawClaims: Array<z.infer<typeof ExtractedClaimSchema>> = [];
   const sourceEvals = new Map<string, z.infer<typeof SourceEvalSchema>>();
 
   for (const batch of batches) {
-    const perSourceBudget = batch.length <= 2 ? 24_000 : 14_000;
+    const perSourceBudget = batch.length === 1 ? 24_000 : 12_000;
     const sourceBlock = batch
       .map((s) => `=== SOURCE ${s.source_id} (${s.lang}: ${s.title}) ===\n${s.text.slice(0, perSourceBudget)}`)
       .join('\n\n');

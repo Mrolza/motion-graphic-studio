@@ -11,9 +11,9 @@ export const GeneratedCompositions: React.FC = () => (
   <>
       <Composition id="gen-p2-kereta-S1" component={Comp_0} durationInFrames={144} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
       <Composition id="gen-p2-kereta-assembled" component={Comp_1} durationInFrames={1036} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
-      <Composition id="gen-p2-mesin4tak-S1" component={Comp_2} durationInFrames={280} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
-      <Composition id="gen-p2-mesin4tak-S2" component={Comp_3} durationInFrames={173} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
-      <Composition id="gen-p2-mesin4tak-S3" component={Comp_4} durationInFrames={563} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
-      <Composition id="gen-p2-mesin4tak-assembled" component={Comp_5} durationInFrames={1314} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
+      <Composition id="gen-p2-mesin4tak-S1" component={Comp_2} durationInFrames={326} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
+      <Composition id="gen-p2-mesin4tak-S2" component={Comp_3} durationInFrames={321} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
+      <Composition id="gen-p2-mesin4tak-S3" component={Comp_4} durationInFrames={444} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
+      <Composition id="gen-p2-mesin4tak-assembled" component={Comp_5} durationInFrames={1437} fps={30} width={720} height={1280} defaultProps={{ telemetry: false }} />
   </>
 );

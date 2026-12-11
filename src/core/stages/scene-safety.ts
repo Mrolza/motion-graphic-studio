@@ -249,7 +249,8 @@ export function buildVisualSpecForScene(
   }
 
   const knownWheelParts = new Set(['wheel_left', 'wheel_right', 'contact_left', 'contact_right', 'flange']);
-  const knownPistonParts = new Set([
+  const knownPistonCrankParts = new Set(['piston', 'crank', 'conrod']);
+  const knownCylinderSectionParts = new Set([
     'piston',
     'crank',
     'conrod',
@@ -262,7 +263,8 @@ export function buildVisualSpecForScene(
   for (const part of sbScene.visible_parts ?? []) {
     if (
       ((mainEntity === 'wheelset' || mainEntity === 'rail_cross_section') && knownWheelParts.has(part)) ||
-      ((mainEntity === 'piston_crank' || mainEntity === 'cylinder_section') && knownPistonParts.has(part))
+      (mainEntity === 'piston_crank' && knownPistonCrankParts.has(part)) ||
+      (mainEntity === 'cylinder_section' && knownCylinderSectionParts.has(part))
     ) {
       visibleParts.push({ entity: mainEntity, part, maxHudCoverRatio: 0.25 });
     }

@@ -59,30 +59,55 @@ async function main() {
   await resetProjectLastRunCalls(projectId, undefined, REPO);
   const tracker = new RunLlmTracker({ projectDir, limit: 20 });
 
-  await resetFromS2(projectId, projectDir);
+  if (process.argv.includes('--resume-from-s7')) {
+    console.log(`[${projectId}] Resuming from S7 Storyboard QC...`);
+  } else if (process.argv.includes('--resume-from-s3')) {
+    const proj = await loadProject(projectId, REPO);
+    proj.device_profile = 'hemat';
+    for (const k of Object.keys(proj.stages) as Array<keyof typeof proj.stages>) {
+      if (k !== 'S1' && k !== 'S2') proj.stages[k] = 'pending';
+    }
+    await saveProject(proj, REPO);
+    for (const rel of [
+      'storyboard.meta.json',
+      'scenes/cache.json',
+      'qc/storyboard-review.meta.json',
+      'qc/l5-semantic.meta.json',
+      'edits.jsonl',
+    ]) {
+      await rm(path.join(projectDir, rel), { force: true }).catch(() => {});
+    }
+    await rm(path.join(projectDir, 'audio', 'sentences'), { recursive: true, force: true }).catch(() => {});
+  } else {
+    await resetFromS2(projectId, projectDir);
 
-  console.log(`[${projectId}] S2 Research (Part A)...`);
-  await runResearchStage(projectId, { repoRoot: REPO });
-
-  console.log(`[${projectId}] S3+S4 Script & Gate 1 (Part B)...`);
-  const s34 = await runScriptAndQcStage(projectId, REPO);
-  const s4Errs = [...s34.l2Final.issues, ...s34.l0bFinal.report.issues, ...s34.l3Final.issues].filter(
-    (i) => i.severity === 'error'
-  );
-  if (s4Errs.length > 0) {
-    throw new Error(`[${projectId}] Gate 1 failed: ${s4Errs.map((e) => e.message).join('; ')}`);
+    console.log(`[${projectId}] S2 Research (Part A)...`);
+    await runResearchStage(projectId, { repoRoot: REPO });
   }
-  const gate1 = await validateGate1Approval(projectDir);
-  if (!gate1.approved) {
-    throw new Error(`[${projectId}] Gate 1 approval rejected: ${gate1.reasons.join('; ')}`);
+
+  if (!process.argv.includes('--resume-from-s7')) {
+    console.log(`[${projectId}] S3+S4 Script & Gate 1 (Part B)...`);
+    const s34 = await runScriptAndQcStage(projectId, REPO);
+    const s4Errs = [...s34.l2Final.issues, ...s34.l0bFinal.report.issues, ...s34.l3Final.issues].filter(
+      (i) => i.severity === 'error'
+    );
+    if (s4Errs.length > 0) {
+      throw new Error(`[${projectId}] Gate 1 failed: ${s4Errs.map((e) => e.message).join('; ')}`);
+    }
+    const gate1 = await validateGate1Approval(projectDir);
+    if (!gate1.approved) {
+      throw new Error(`[${projectId}] Gate 1 approval rejected: ${gate1.reasons.join('; ')}`);
+    }
+
+    console.log(`[${projectId}] S5 Voice & Tighten...`);
+    await runVoiceStage(projectId, { repoRoot: REPO });
+    await tightenExistingVoiceStage(projectId, REPO);
+
+    console.log(`[${projectId}] S6+S7 Storyboard & QC...`);
+    await runStoryboardStage(projectId, REPO, { tracker });
+  } else {
+    console.log(`[${projectId}] S7 Storyboard QC...`);
   }
-
-  console.log(`[${projectId}] S5 Voice & Tighten...`);
-  await runVoiceStage(projectId, { repoRoot: REPO });
-  await tightenExistingVoiceStage(projectId, REPO);
-
-  console.log(`[${projectId}] S6+S7 Storyboard & QC...`);
-  await runStoryboardStage(projectId, REPO, { tracker });
   const sbQc = await runStoryboardQcStage(projectId, REPO, { tracker });
   const sbErrs = sbQc.report.issues.filter((i) => i.severity === 'error');
   if (sbErrs.length > 0) {

@@ -45,11 +45,31 @@ async function defaultSynthesizeSentence(params: {
   destDisk: string;
   repoRoot: string;
 }): Promise<{ duration_sec: number; words: WordTiming[]; engine_used: string }> {
-  const res = await synthesizeScenesVoiceOver({
+  let res = await synthesizeScenesVoiceOver({
     scenes: [{ scene_number: 1, narration: params.text }],
     voice: params.voice,
   });
-  const asset = res.audioAssets[0]!;
+  let asset = res.audioAssets[0]!;
+  if (asset.engine_used !== 'msedge-tts') {
+    await rm(
+      path.isAbsolute(asset.local_file_path)
+        ? asset.local_file_path
+        : path.join(params.repoRoot, asset.local_file_path),
+      { force: true }
+    ).catch(() => {});
+    await new Promise((r) => setTimeout(r, 400));
+    const retry = await synthesizeScenesVoiceOver({
+      scenes: [{ scene_number: 1, narration: params.text }],
+      voice: params.voice,
+    });
+    if (retry.audioAssets[0]!.engine_used === 'msedge-tts') {
+      res = retry;
+      asset = res.audioAssets[0]!;
+    } else {
+      res = retry;
+      asset = res.audioAssets[0]!;
+    }
+  }
   const srcDisk = path.isAbsolute(asset.local_file_path)
     ? asset.local_file_path
     : path.join(params.repoRoot, asset.local_file_path);

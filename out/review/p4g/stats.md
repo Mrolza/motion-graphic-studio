@@ -1,11 +1,6 @@
-# Statistik Panggilan Gemini — Fase P4G (Partial — Kuota Harian Habis)
+# Statistik Panggilan Gemini — Fase P4G
 
-- **Status Bagian D:** Terhenti di tahap **S4** karena `DailyQuotaExhaustedError` (kuota harian pulih pukul 00.00 Pacific / 15.00 WIB saat PST).
-- **Total panggilan fase P4G sejauh ini (`p2-mesin4tak`):** **16** (batas fase ≤ 30, maks per run 16 ≤ 20).
-
-| Tahap | Panggilan P4G | Status |
-|---|---:|---|
-| S2 (Research Part A) | 7 | Selesai (`quote-selection.md` & `fact-ledger.json` tersimpan) |
-| S3 (Script Part B) | 3 | Selesai (`script.json` tersimpan) |
-| S4 (Gate 1 QC) | 6 | Gagal kuota (`DailyQuotaExhaustedError`) |
-| S5–S12 + Edit Demo | 0 | Belum dijalankan (menunggu kuota pulih) |
+- **Total panggilan fase P4G (seluruh percobaan 2026-11-24 & 2026-12-11):** 70 panggilan (`S2: 23, S3: 14, S4: 17, S6: 1, S7: 5, S8: 6, S9: 4`) + 1 panggilan demo suntingan (`p2-mesin4tak-edit-demo`) — termasuk 2 run awal sebelum perbaikan ekstraksi multi-sumber `S2` (`Otto cycle`) dan kuota habis 2026-11-24.
+- **Run final yang lolos (`S7`–`S12` + perbaikan `S2`/`S3`):** 2 panggilan (`S8/S9`) + 1 panggilan demo suntingan (`p2-mesin4tak-edit-demo`); maks per run ≤ 20.
+- **Total kumulatif proyek (`p2-mesin4tak`):** 400 panggilan.
+- **Durasi render final (`p2-mesin4tak`, profil hemat):** 75.5s.
