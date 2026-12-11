@@ -5,6 +5,7 @@ import {
   GEMINI_REQUEST_TIMEOUT_MS,
   resolveGeminiModel,
 } from './gemini-config';
+import { generateMockJson } from './mock-fixtures';
 
 export class DailyQuotaExhaustedError extends Error {
   constructor(message: string) {
@@ -84,6 +85,24 @@ export async function generateJson<T>(
   prompt: string,
   opts: GenerateJsonOptions = {}
 ): Promise<GenerateJsonResult<T>> {
+  if (process.env.MGS_LLM === 'mock') {
+    const mockRes = generateMockJson(schema, prompt, opts);
+    opts.onCallRecord?.({
+      stage: opts.stage ?? 'unknown',
+      model: mockRes.usage.model,
+      durationMs: 1,
+      ok: true,
+      inputTokens: mockRes.usage.inputTokens,
+      outputTokens: mockRes.usage.outputTokens,
+    });
+    return {
+      data: mockRes.data,
+      model: mockRes.usage.model,
+      attempts: 1,
+      httpRetries: 0,
+      totalDurationMs: 1,
+    };
+  }
   const apiKey = opts.apiKey ?? process.env.GEMINI_API_KEY;
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY is not set in environment');

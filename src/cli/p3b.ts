@@ -1,9 +1,12 @@
-import { resetProjectLastRunCalls } from '@core/project/store';
+import { readFile, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { getProjectDir, resetProjectLastRunCalls } from '@core/project/store';
 import { runStoryboardQcStage } from '@core/qc/storyboard';
 import { runPreviewRenderStage } from '@core/stages/preview';
 import { runScenesStage } from '@core/stages/scene-coder';
 import { runStoryboardStage } from '@core/stages/storyboard';
 import { runVoiceStage } from '@core/stages/voice';
+import { parseFlag } from './gate1';
 
 export async function cmdVoice(args: string[]) {
   const id = args[0];
@@ -31,7 +34,18 @@ export async function cmdStoryboard(args: string[]) {
 
 export async function cmdScenes(args: string[]) {
   const id = args[0];
-  if (!id) throw new Error('Usage: mgs scenes <id>');
+  if (!id) throw new Error('Usage: mgs scenes <id> [--scene S2]');
+  const onlyScene = parseFlag(args, '--scene');
+  if (onlyScene) {
+    const cachePath = path.join(getProjectDir(id), 'scenes', 'cache.json');
+    try {
+      const cache = JSON.parse(await readFile(cachePath, 'utf-8')) as Record<string, unknown>;
+      delete cache[onlyScene];
+      await writeFile(cachePath, JSON.stringify(cache, null, 2), 'utf-8');
+    } catch {
+      // no cache yet
+    }
+  }
   const records = await runScenesStage(id);
   for (const r of records) {
     console.log(

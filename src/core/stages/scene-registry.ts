@@ -44,11 +44,18 @@ export async function syncGeneratedRegistry(repoRoot = process.cwd()): Promise<v
     )
     .join('\n');
 
+  const mapEntries = comps
+    .map(
+      (c, idx) =>
+        `  '${c.id}': { component: Comp_${idx}, durationInFrames: ${c.durationInFrames} },`
+    )
+    .join('\n');
+
   const remotionPkg = 'remo' + 'tion';
   const content =
     comps.length === 0
-      ? `import React from 'react';\n\nexport const GeneratedCompositions: React.FC = () => null;\n`
-      : `import React from 'react';\nimport { Composition } from '${remotionPkg}';\n${imports}\n\nexport const GeneratedCompositions: React.FC = () => (\n  <>\n${jsx}\n  </>\n);\n`;
+      ? `import React from 'react';\n\nexport const GENERATED_COMPOSITIONS: Record<string, { component: React.FC<any>; durationInFrames: number }> = {};\nexport const GeneratedCompositions: React.FC = () => null;\n`
+      : `import React from 'react';\nimport { Composition } from '${remotionPkg}';\n${imports}\n\nexport const GENERATED_COMPOSITIONS: Record<string, { component: React.FC<any>; durationInFrames: number }> = {\n${mapEntries}\n};\n\nexport const GeneratedCompositions: React.FC = () => (\n  <>\n${jsx}\n  </>\n);\n`;
 
   await writeFile(path.join(genRoot, 'registry.tsx'), content, 'utf-8');
 }

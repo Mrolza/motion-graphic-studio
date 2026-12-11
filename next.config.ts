@@ -4,6 +4,15 @@ import type { NextConfig } from 'next';
 const rootNodeModules = path.resolve(process.cwd(), 'node_modules');
 
 const nextConfig: NextConfig = {
+  serverExternalPackages: [
+    '@remotion/bundler',
+    '@remotion/renderer',
+    'esbuild',
+    '@ffmpeg-installer/ffmpeg',
+    '@ffprobe-installer/ffprobe',
+    'fluent-ffmpeg',
+    'msedge-tts',
+  ],
   webpack: (config, { isServer }) => {
     config.resolve.alias = {
       ...config.resolve.alias,

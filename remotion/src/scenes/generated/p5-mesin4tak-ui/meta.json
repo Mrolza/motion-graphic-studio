@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gen-p5-mesin4tak-ui-S1",
+    "importPath": "./S1",
+    "exportName": "Scene_S1",
+    "durationInFrames": 135
+  },
+  {
+    "id": "gen-p5-mesin4tak-ui-S2",
+    "importPath": "./S2",
+    "exportName": "Scene_S2",
+    "durationInFrames": 148
+  },
+  {
+    "id": "gen-p5-mesin4tak-ui-S3",
+    "importPath": "./S3",
+    "exportName": "Scene_S3",
+    "durationInFrames": 581
+  },
+  {
+    "id": "gen-p5-mesin4tak-ui-S4",
+    "importPath": "./S4",
+    "exportName": "Scene_S4",
+    "durationInFrames": 127
+  }
+]

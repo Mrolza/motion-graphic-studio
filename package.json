@@ -13,7 +13,8 @@
     "typecheck": "tsc --noEmit && npm --prefix remotion run typecheck",
     "test": "vitest run",
     "check:size": "node --import tsx scripts/check-size.ts",
-    "verify": "npm run generate:kit-api && npm run typecheck && npm run test && npm run check:size"
+    "verify": "npm run generate:kit-api && npm run typecheck && npm run test && npm run check:size",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
