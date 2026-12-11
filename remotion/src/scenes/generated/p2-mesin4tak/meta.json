@@ -3,24 +3,24 @@
     "id": "gen-p2-mesin4tak-S1",
     "importPath": "./S1",
     "exportName": "Scene_S1",
-    "durationInFrames": 280
+    "durationInFrames": 326
   },
   {
     "id": "gen-p2-mesin4tak-S2",
     "importPath": "./S2",
     "exportName": "Scene_S2",
-    "durationInFrames": 173
+    "durationInFrames": 321
   },
   {
     "id": "gen-p2-mesin4tak-S3",
     "importPath": "./S3",
     "exportName": "Scene_S3",
-    "durationInFrames": 563
+    "durationInFrames": 444
   },
   {
     "id": "gen-p2-mesin4tak-assembled",
     "importPath": "./Assembled",
     "exportName": "AssembledProject",
-    "durationInFrames": 1314
+    "durationInFrames": 1437
   }
 ]

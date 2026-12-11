@@ -10,24 +10,23 @@ import {
   HudLayout,
   HudZone,
   Hud,
-  useDriver,
-  StoryboardHudDataItem,
+  useDriver
 } from '../../../kit';
 
 export interface Scene_S1Props {
   telemetry?: boolean;
-  hudData?: StoryboardHudDataItem[];
+  hudData?: any[];
 }
 
 const Scene_S1Inner: React.FC<{ telemetry?: boolean }> = ({ telemetry }) => {
   const driver = useDriver({
     name: 'crank_angle',
     from: 0,
-    to: 90,
+    to: 360,
     unit: '°',
-    startSec: 1.29,
-    durationSec: 8.05,
-    curve: 'linear',
+    startSec: 1.52,
+    durationSec: 9.35,
+    curve: 'linear'
   });
 
   return (
@@ -56,10 +55,7 @@ const Scene_S1Inner: React.FC<{ telemetry?: boolean }> = ({ telemetry }) => {
         />
         <CameraRig
           mode="frameEntities"
-          focusBox={{
-            center: [0, 1.72, 0],
-            size: [2.05, 3.15, 2.05],
-          }}
+          focusBox={{ center: [0, 1.72, 0], size: [2.05, 3.15, 2.05] }}
           padding={1.25}
         />
       </BlueprintStage>
@@ -67,10 +63,7 @@ const Scene_S1Inner: React.FC<{ telemetry?: boolean }> = ({ telemetry }) => {
   );
 };
 
-export const Scene_S1: React.FC<Scene_S1Props> = ({
-  telemetry = false,
-  hudData = [],
-}) => (
+export const Scene_S1: React.FC<Scene_S1Props> = ({ telemetry = false, hudData = [] }) => (
   <TelemetryProvider enabled={telemetry}>
     <StoryboardHudProvider items={hudData}>
       <Scene_S1Inner telemetry={telemetry} />

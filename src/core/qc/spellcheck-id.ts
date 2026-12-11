@@ -37,6 +37,8 @@ const BASE_ID_WORDS = new Set([
   'membuang', 'percikan', 'ruang', 'sumbu', 'torsi', 'kecepatan', 'jarang', 'banding',
   'derajat', 'mm', 'cm', 'm', 'km', 'jam', 'rpm', 'cc', 'vs', 'atas', 'bantu', 'membantu',
   'memungkinkan', 'mengurangi', 'mempertahankan', 'menunjukkan', 'menjelaskan', 'lihat',
+  'sistem', 'kerja', 'total', 'mekanis', 'fluida', 'gas', 'panas', 'suhu', 'volume',
+  'otto', 'ideal', 'putar', 'terkompresi', 'penyalaan', 'saluran', 'penuh', 'persiapan',
 ]);
 
 const PREFIXES = ['ter', 'ber', 'meng', 'meny', 'mem', 'men', 'me', 'di', 'ke', 'per', 'pe', 'se'];

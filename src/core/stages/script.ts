@@ -14,6 +14,7 @@ import {
 } from '@core/project/store';
 import { verifyScriptL0bAndL3, type L0bResult } from '@core/qc/l0b-quality';
 import { countScriptWords, verifyScriptL2 } from '@core/qc/l2-script';
+import { scoreQuoteClarity } from '@core/research/quote-scorer';
 import type { Concept } from '@core/stages/ideate';
 
 export interface ScriptAndQcResult {
@@ -141,7 +142,20 @@ export async function runScriptAndQcStage(
     'utf-8'
   );
 
-  const claimsPayload = verifiedClaims.map((c) => ({
+  const clearClaims = verifiedClaims.filter((c) => {
+    const sc = scoreQuoteClarity(c.sources[0]?.quote ?? '').score;
+    if (sc >= 50) return true;
+    // Keep low-scoring claim only if it's the sole verified claim for its step_id
+    if (c.step_id) {
+      return !verifiedClaims.some(
+        (other) => other.id !== c.id && other.step_id === c.step_id && scoreQuoteClarity(other.sources[0]?.quote ?? '').score >= 50
+      );
+    }
+    return false;
+  });
+  const usableClaims = clearClaims.length >= 4 ? clearClaims : verifiedClaims;
+
+  const claimsPayload = usableClaims.map((c) => ({
     id: c.id,
     text: c.text,
     value: c.value,

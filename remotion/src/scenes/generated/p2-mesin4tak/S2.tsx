@@ -1,32 +1,31 @@
 import React from 'react';
-import { 
-  BlueprintStage, 
-  CameraRig, 
-  Ground, 
-  CylinderSection, 
-  SceneTransition, 
-  HudLayout, 
-  HudZone, 
-  Hud, 
-  useDriver, 
-  StoryboardHudProvider, 
+import {
+  BlueprintStage,
+  CameraRig,
+  Ground,
+  CylinderSection,
+  HudLayout,
+  HudZone,
+  Hud,
+  SceneTransition,
+  StoryboardHudProvider,
   TelemetryProvider,
-  StoryboardHudDataItem 
+  useDriver
 } from '../../../kit';
 
 export interface Scene_S2Props {
   telemetry?: boolean;
-  hudData?: StoryboardHudDataItem[];
+  hudData?: any[];
 }
 
-const Scene_S2Inner: React.FC<{ telemetry: boolean }> = ({ telemetry }) => {
+const Scene_S2Inner: React.FC<{ telemetry?: boolean }> = ({ telemetry }) => {
   const driver = useDriver({
     name: 'crank_angle',
     from: 0,
-    to: 180,
+    to: 360,
     unit: '°',
-    startSec: 4.96,
-    durationSec: 0.8,
+    startSec: 0,
+    durationSec: 10.71,
     curve: 'linear'
   });
 
@@ -39,21 +38,11 @@ const Scene_S2Inner: React.FC<{ telemetry: boolean }> = ({ telemetry }) => {
           <HudLayout palette="blueprint-navy">
             <HudZone zone="callout" palette="blueprint-navy">
               <Hud id="S2_H1" driver={driver} palette="blueprint-navy" />
+              <Hud id="S2_H2" driver={driver} palette="blueprint-navy" />
             </HudZone>
           </HudLayout>
         }
       >
-        <CameraRig
-          mode="frameEntities"
-          focusBox={{
-            center: [0, 1.72, 0],
-            size: [1.55, 3.05, 0.95]
-          }}
-          padding={1.18}
-          startAngleDeg={0}
-          endAngleDeg={0}
-          elevationDeg={2}
-        />
         <Ground size={36} divisions={36} y={-0.55} />
         <CylinderSection
           entityId="cylinder_section"
@@ -61,6 +50,15 @@ const Scene_S2Inner: React.FC<{ telemetry: boolean }> = ({ telemetry }) => {
           crankAngleDeg={driver.value}
           position={[0, 0.35, 0]}
           palette="blueprint-navy"
+        />
+        <CameraRig
+          mode="frameEntities"
+          framing="portrait-center"
+          focusBox={{ center: [0, 1.35, 0], size: [1.55, 3.25, 0.95] }}
+          padding={1.45}
+          startAngleDeg={0}
+          endAngleDeg={0}
+          elevationDeg={2}
         />
       </BlueprintStage>
     </SceneTransition>

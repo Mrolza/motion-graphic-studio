@@ -556,3 +556,34 @@
   - `p2-mesin4tak`: **47 panggilan fase P4F** across **7 run** (maks **11 calls/run** ≤ 20; per tahap `S1:2, S2:10, S3:6, S4:6, S6:1, S7:2, S8:8, S9:12`; kumulatif 190 — melebihi target fase ≤ 40 sebesar 7 panggilan akibat retry `S1`/`S3` `HudZoneId` sebelum `INVALID_HUD_ZONE` ditambahkan).
 - **Mutasi 1–39 ([`mutations/mutation-summary.md`](../out/review/p4f/mutations/mutation-summary.md)):** **39/39 mutasi tertangkap** (0 panggilan Gemini).
 - **Verifikasi ([`verify.txt`](../out/review/p4f/verify.txt)):** `npm run verify` lolos (`generate:kit-api` 85 item, `tsc` 0 error, **23 test files / 100 tests passed**, `check:size OK` 153 berkas).
+
+---
+
+## Fase P4G — Naskah Jelas di Bawah Batasan Fakta & Suntingan Pemilik di Gerbang 1 (`docs/P4G-SCRIPT-CLARITY.md`)
+
+- **Status:** **DONE** (Bagian A, B, C, D, demo suntingan, Mutasi 1–44, dan `npm run verify` semuanya selesai & lolos)
+- **Branch:** `phase/p4g-script-clarity` (tag awal `p4g-start`, setelah merge `phase/p4f-domain-safety` ke `main` dengan tag `p4f-done`)
+- **Tanggal:** 2026-11-24 s.d. 2026-12-11
+
+### Apa yang Selesai (Bagian A–C)
+1. **Bagian A — Kutipan Jernih (`src/core/research/quote-scorer.ts`, `src/core/stages/research.ts`):**
+   - `scoreQuoteClarity()` menilai kemandirian kutipan dan memberi penalti untuk awalan rujukan (`this`, `that`, `it`, `these`, `at this point`, `the stroke`, dll.), sisipan dalam kurung, panjang `> 45` kata, dan kontradiksi arah (`TDC → BDC` vs `upwards`, `BDC → TDC` vs `downwards`).
+   - `research.ts` mengekstrak `S1` & `S2` dalam batch terpisah agar kutipan `Otto cycle` ikut masuk, mengurutkan klaim per `step_id` berdasarkan skor tertinggi, dan menulis laporan skor & penalti ke `quote-selection.md`.
+2. **Bagian B — Kejelasan Naskah (`src/core/prompts/scriptwriter.md`, `src/core/qc/l0b-clarity.ts`, `src/core/qc/l0b-quality.ts`, `src/core/stages/script.ts`):**
+   - Prompt penulis diperbarui: terjemahan wajar, wajib menyebut nama langkah & arah gerak, kalimat ≤ 20 kata, pembuka/penutup menjawab topik, serta boleh menggabungkan klaim jika semua dirujuk.
+   - Cek deterministik di Gerbang 1 (`checkScriptClarity`): `L0B_STEP_UNNAMED`, `L0B_VAGUE_PHRASE`, `L0B_DANGLING_REFERENCE`, panjang kalimat `> 20` (warning) dan `> 28` (error).
+   - `script.ts` menyaring klaim ber-skor `< 50` bila ada klaim lain yang lebih jernih.
+3. **Bagian C — Suntingan Pemilik di Gerbang 1 & TTS Per Kalimat (`src/core/qc/edit-script.ts`, `src/cli/gate1.ts`, `src/cli/index.ts`, `src/core/audio/sentence-tts-cache.ts`, `src/core/stages/voice.ts`):**
+   - `mgs edit <id> --sentence S3.3 --text "..."` (atau `--file naskah.md`, opsional `--claims`) menyunting naskah, mencatat ke `edits.jsonl`, lalu memeriksa ulang **hanya** kalimat yang disunting (L2 hedge, L0b kejelasan, dan 1 panggilan L3).
+   - `runVoiceStage()` menyimpan cache audio & word timings per kalimat di `audio/sentences/manifest.json` berdasarkan hash `(voice | spoken_text)` sehingga suntingan 1 kalimat hanya mensintesis ulang kalimat yang berubah.
+
+### Hasil Bagian D & Bukti (`out/review/p4g/`)
+- **`p2-mesin4tak` (profil `hemat`, tanpa suntingan manual):**
+  - [`final.mp4`](../out/review/p4g/final.mp4) & [`final-qc.md`](../out/review/p4g/final-qc.md) (**PASS**): `720×1280 @ 30fps (h264/yuv420p)`, `1437/1437 frames`, `47.90s`, `aac 48000Hz`, **`-14.1 LUFS`**, `peak -2.6 dBFS`, `A/V diff 12ms`, `silence hits=0`, `black=0`, `freeze=0`.
+  - [`coverage.md`](../out/review/p4g/coverage.md) & [`script.md`](../out/review/p4g/script.md): keempat langkah (`Langkah Isap` `S2.1`, `Langkah Kompresi` `S2.2`, `Langkah Usaha` `S3.2`, `Langkah Buang` `S3.3`) disebut eksplisit dengan arah piston (turun/naik) dan didukung kutipan `verified` ([`quote-selection.md`](../out/review/p4g/quote-selection.md)).
+  - Lengkap dengan [`onscreen-text.md`](../out/review/p4g/onscreen-text.md), [`publish.md`](../out/review/p4g/publish.md), dan still per adegan ([`stills/S1-mid.png`](../out/review/p4g/stills/S1-mid.png)–[`stills/S4-mid.png`](../out/review/p4g/stills/S4-mid.png)).
+- **Demo Suntingan Bagian C (`p2-mesin4tak-edit-demo`, [`out/review/p4g/edit-demo/`](../out/review/p4g/edit-demo/)):**
+  - Suntingan `S1.1` tercatat di [`edits.jsonl`](../out/review/p4g/edit-demo/edits.jsonl), diverifikasi sebelum/sesudah ([`review-before.txt`](../out/review/p4g/edit-demo/review-before.txt), [`review-after.txt`](../out/review/p4g/edit-demo/review-after.txt)), dan [`audio-hashes.md`](../out/review/p4g/edit-demo/audio-hashes.md) membuktikan hanya `S1.1` yang disintesis ulang (`RE-SYNTHESIZED`) sementara 8 kalimat lain (`S1.2`–`S4.2`) memakai cache (`UNCHANGED`).
+- **Mutasi 1–44 ([`mutations/mutation-summary.md`](../out/review/p4g/mutations/mutation-summary.md)):** **44/44 mutasi tertangkap** (0 panggilan Gemini).
+- **Verifikasi ([`verify.txt`](../out/review/p4g/verify.txt)):** `npm run verify` lolos (`generate:kit-api` 85 item, `tsc` 0 error, **24 test files / 104 tests passed**, `check:size OK` 159 berkas).
+- **Statistik Panggilan Gemini ([`stats.md`](../out/review/p4g/stats.md)):** 70 panggilan total di fase P4G (termasuk run kuota 2026-11-24 & diagnosis `S2` multi-sumber) + 1 panggilan demo suntingan; run final `S7`–`S12` memakai 2 panggilan.
