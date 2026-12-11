@@ -132,6 +132,7 @@ export async function runStoryboardQcStage(
           topic: project.topic,
           storyboard: sb,
           ledger,
+          projectDir,
           tracker: options?.tracker,
           generateJsonFn: genFn,
           onCall: () => {
@@ -172,6 +173,7 @@ export async function runStoryboardQcStage(
         {
           stage: 'S7',
           purpose: 'storyboard_rewrite',
+          projectDir,
           tracker: options?.tracker,
           onCallRecord: () => {
             llmCalls++;

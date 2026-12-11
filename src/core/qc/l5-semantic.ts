@@ -91,11 +91,12 @@ export async function verifyStoryboardL5Semantic(params: {
   topic: string;
   storyboard: Storyboard;
   ledger: FactLedger;
+  projectDir?: string;
   tracker?: RunLlmTracker;
   onCall?: () => void;
   generateJsonFn?: typeof generateJson;
 }): Promise<{ report: QcReport; verdicts: L5SemanticVerdict[] }> {
-  const { topic, storyboard, ledger, tracker, onCall, generateJsonFn } = params;
+  const { topic, storyboard, ledger, projectDir, tracker, onCall, generateJsonFn } = params;
   const claimMap = new Map(ledger.claims.map((c) => [c.id, c]));
   const issues: QcIssue[] = [];
 
@@ -152,6 +153,7 @@ export async function verifyStoryboardL5Semantic(params: {
   const res = await genFn(L5SemanticLlmSchema, prompt, {
     stage: 'S7',
     purpose: 'l5_semantic',
+    projectDir,
     tracker,
     onCallRecord: onCall,
   });

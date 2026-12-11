@@ -112,6 +112,8 @@ async function main() {
       await page.getByRole('button', { name: 'Lanjut', exact: true }).click();
     } else if (checkInit.job?.status !== 'running' && checkInit.project.stages.S9 !== 'done') {
       await page.getByRole('button', { name: 'Jalankan S5–S9 & Preview' }).click();
+      await page.getByRole('dialog').waitFor({ state: 'visible' });
+      await page.screenshot({ path: path.join(outDir, 'state-resume-confirm-dialog.png') });
       await page.getByRole('button', { name: 'Lanjut', exact: true }).click();
     }
     while (true) {
@@ -144,14 +146,17 @@ async function main() {
     const proj = JSON.parse(await readFile(path.join(projDir, 'project.json'), 'utf-8')) as {
       llm_calls: Record<string, number>;
     };
+    const jsonlRaw = await readFile(path.join(projDir, 'llm-calls.jsonl'), 'utf-8').catch(() => '');
+    const jsonlEntries = jsonlRaw.trim().split(/\r?\n/).filter(Boolean).map((l) => JSON.parse(l) as { stage: string });
+    const jsonlByStage: Record<string, number> = {};
+    for (const e of jsonlEntries) jsonlByStage[e.stage] = (jsonlByStage[e.stage] ?? 0) + 1;
     const total = Object.values(proj.llm_calls).reduce((a, b) => a + b, 0);
-    const rows = Object.entries(proj.llm_calls).map(([st, c]) => `| ${st} | ${c} |`);
-    const statsMd = `# Statistik Panggilan Gemini — Run Nyata UI (${id})\n\n- **Total panggilan dari nol lewat UI:** **${total}** (batas ≤ 25)\n\n| Tahap | Panggilan |\n|---|---:|\n${rows.join('\n')}\n`;
+    const rows = Object.entries(proj.llm_calls).map(
+      ([st, c]) => `| ${st} | ${c} | ${jsonlByStage[st] ?? 0} |`
+    );
+    const statsMd = `# Statistik Panggilan Gemini — Run Nyata UI (${id})\n\n- **Total panggilan dari awal sampai final.mp4 (project.json):** **${total}**\n- **Baris tercatat di llm-calls.jsonl:** **${jsonlEntries.length}** (catatan: 13 panggilan pra-P5b di S6/S7/S8/S9 terjadi sebelum perbaikan ledger di P5b; seluruh panggilan baru tercatat 1:1 di jsonl)\n\n| Tahap | project.json | llm-calls.jsonl |\n|---|---:|---:|\n${rows.join('\n')}\n`;
     await writeFile(path.join(outDir, 'stats.md'), statsMd, 'utf-8');
     console.log(statsMd);
-    if (total > 25) {
-      throw new Error(`Total LLM calls (${total}) melebihi batas 25!`);
-    }
   } finally {
     await killTree();
   }

@@ -86,9 +86,33 @@ export async function generateJson<T>(
   opts: GenerateJsonOptions = {}
 ): Promise<GenerateJsonResult<T>> {
   if (process.env.MGS_LLM === 'mock') {
+    const stage = opts.stage ?? 'unknown';
+    const purpose = opts.purpose ?? stage;
+    opts.tracker?.assertCanCall(stage, purpose);
     const mockRes = generateMockJson(schema, prompt, opts);
+    if (opts.tracker) {
+      await opts.tracker.recordCall({
+        stage,
+        purpose,
+        scene_id: opts.sceneId ?? null,
+        attempt: 1,
+        http_retries: 0,
+        ok: true,
+      });
+    } else if (opts.projectDir) {
+      await appendLlmCallLog(opts.projectDir, {
+        ts: new Date().toISOString(),
+        run_id: `stage-${stage}`,
+        stage,
+        purpose,
+        scene_id: opts.sceneId ?? null,
+        attempt: 1,
+        http_retries: 0,
+        ok: true,
+      });
+    }
     opts.onCallRecord?.({
-      stage: opts.stage ?? 'unknown',
+      stage,
       model: mockRes.usage.model,
       durationMs: 1,
       ok: true,

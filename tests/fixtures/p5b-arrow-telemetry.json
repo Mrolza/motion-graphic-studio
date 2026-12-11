@@ -1,0 +1,6722 @@
+[
+  {
+    "frame": 0,
+    "sec": 0,
+    "drivers": {
+      "crank_angle": {
+        "value": 360,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 259,
+          "y": 283.6,
+          "width": 204.1,
+          "height": 375
+        },
+        "parts": {
+          "piston": {
+            "x": 279.9,
+            "y": 377.1,
+            "width": 161.6,
+            "height": 55.7
+          },
+          "crank": {
+            "x": 327.2,
+            "y": 544.3,
+            "width": 65.7,
+            "height": 99.5
+          },
+          "intake_valve": {
+            "x": 304.8,
+            "y": 283.7,
+            "width": 60,
+            "height": 59.5
+          },
+          "exhaust_valve": {
+            "x": 355.3,
+            "y": 283.7,
+            "width": 59.1,
+            "height": 58.3
+          },
+          "spark_plug": {
+            "x": 333.1,
+            "y": 283.7,
+            "width": 53.9,
+            "height": 69.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 360,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "on",
+          "piston_y": 2.45
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.7,
+          "y": 653.3,
+          "width": 18.7,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": -999259,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": -999199,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 360°",
+        "domText": "Sudut Poros Engkol 360°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 360,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 8,
+    "sec": 0.267,
+    "drivers": {
+      "crank_angle": {
+        "value": 365.772,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 259,
+          "y": 283.6,
+          "width": 204.1,
+          "height": 377.5
+        },
+        "parts": {
+          "piston": {
+            "x": 279.9,
+            "y": 377.5,
+            "width": 161.6,
+            "height": 55.8
+          },
+          "crank": {
+            "x": 325.2,
+            "y": 543.4,
+            "width": 69.7,
+            "height": 103.1
+          },
+          "intake_valve": {
+            "x": 304.8,
+            "y": 283.7,
+            "width": 60,
+            "height": 59.5
+          },
+          "exhaust_valve": {
+            "x": 355.3,
+            "y": 283.7,
+            "width": 59.1,
+            "height": 58.3
+          },
+          "spark_plug": {
+            "x": 333.1,
+            "y": 283.7,
+            "width": 53.9,
+            "height": 69.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 365.77,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "on",
+          "piston_y": 2.446
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.7,
+          "y": 653.3,
+          "width": 18.7,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 366°",
+        "domText": "Sudut Poros Engkol 366°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 365.772,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 16,
+    "sec": 0.533,
+    "drivers": {
+      "crank_angle": {
+        "value": 372.276,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 259.2,
+          "y": 283.6,
+          "width": 203.9,
+          "height": 380
+        },
+        "parts": {
+          "piston": {
+            "x": 280,
+            "y": 378.7,
+            "width": 161.4,
+            "height": 55.9
+          },
+          "crank": {
+            "x": 323.2,
+            "y": 543.2,
+            "width": 73.7,
+            "height": 106
+          },
+          "intake_valve": {
+            "x": 304.8,
+            "y": 283.6,
+            "width": 59.9,
+            "height": 59.5
+          },
+          "exhaust_valve": {
+            "x": 355.5,
+            "y": 283.7,
+            "width": 59,
+            "height": 58.3
+          },
+          "spark_plug": {
+            "x": 333.2,
+            "y": 283.7,
+            "width": 53.8,
+            "height": 69.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 372.28,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "on",
+          "piston_y": 2.433
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.7,
+          "y": 653.3,
+          "width": 18.6,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 372°",
+        "domText": "Sudut Poros Engkol 372°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 372.276,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 24,
+    "sec": 0.8,
+    "drivers": {
+      "crank_angle": {
+        "value": 378.78,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 259.5,
+          "y": 283.5,
+          "width": 203.3,
+          "height": 382.1
+        },
+        "parts": {
+          "piston": {
+            "x": 280.3,
+            "y": 380.9,
+            "width": 160.9,
+            "height": 56
+          },
+          "crank": {
+            "x": 321.5,
+            "y": 543.8,
+            "width": 77,
+            "height": 107.6
+          },
+          "intake_valve": {
+            "x": 304.6,
+            "y": 283.6,
+            "width": 59.7,
+            "height": 59.5
+          },
+          "exhaust_valve": {
+            "x": 355.8,
+            "y": 283.6,
+            "width": 58.9,
+            "height": 58.3
+          },
+          "spark_plug": {
+            "x": 333.3,
+            "y": 283.6,
+            "width": 53.7,
+            "height": 69.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 378.78,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "on",
+          "piston_y": 2.41
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.7,
+          "y": 653.3,
+          "width": 18.6,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 379°",
+        "domText": "Sudut Poros Engkol 379°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 378.78,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 32,
+    "sec": 1.067,
+    "drivers": {
+      "crank_angle": {
+        "value": 385.285,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 260.3,
+          "y": 283.3,
+          "width": 202.1,
+          "height": 383.8
+        },
+        "parts": {
+          "piston": {
+            "x": 280.9,
+            "y": 383.9,
+            "width": 159.9,
+            "height": 56.2
+          },
+          "crank": {
+            "x": 320.1,
+            "y": 545.2,
+            "width": 82.1,
+            "height": 107.9
+          },
+          "intake_valve": {
+            "x": 304.3,
+            "y": 283.4,
+            "width": 59.3,
+            "height": 59.5
+          },
+          "exhaust_valve": {
+            "x": 356.5,
+            "y": 283.4,
+            "width": 58.6,
+            "height": 58.4
+          },
+          "spark_plug": {
+            "x": 350.2,
+            "y": 283.4,
+            "width": 19.6,
+            "height": 55.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 385.28,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.378
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.8,
+          "y": 653.4,
+          "width": 18.5,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 385°",
+        "domText": "Sudut Poros Engkol 385°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 385.285,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 40,
+    "sec": 1.333,
+    "drivers": {
+      "crank_angle": {
+        "value": 391.789,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 261.9,
+          "y": 283,
+          "width": 199.6,
+          "height": 385.2
+        },
+        "parts": {
+          "piston": {
+            "x": 282.1,
+            "y": 387.7,
+            "width": 157.8,
+            "height": 56.5
+          },
+          "crank": {
+            "x": 319.1,
+            "y": 547.3,
+            "width": 88.3,
+            "height": 107
+          },
+          "intake_valve": {
+            "x": 303.9,
+            "y": 283.1,
+            "width": 58.5,
+            "height": 59.5
+          },
+          "exhaust_valve": {
+            "x": 357.7,
+            "y": 283.1,
+            "width": 58,
+            "height": 58.5
+          },
+          "spark_plug": {
+            "x": 350.3,
+            "y": 283.1,
+            "width": 19.4,
+            "height": 55.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 391.79,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.338
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.9,
+          "y": 653.5,
+          "width": 18.2,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 392°",
+        "domText": "Sudut Poros Engkol 392°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 391.789,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 48,
+    "sec": 1.6,
+    "drivers": {
+      "crank_angle": {
+        "value": 398.293,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 264.5,
+          "y": 282.3,
+          "width": 195.1,
+          "height": 386.2
+        },
+        "parts": {
+          "piston": {
+            "x": 284.2,
+            "y": 392,
+            "width": 154.1,
+            "height": 56.6
+          },
+          "crank": {
+            "x": 318.7,
+            "y": 550.4,
+            "width": 93.8,
+            "height": 104.5
+          },
+          "intake_valve": {
+            "x": 303.6,
+            "y": 282.4,
+            "width": 56.9,
+            "height": 59.6
+          },
+          "exhaust_valve": {
+            "x": 359.5,
+            "y": 282.5,
+            "width": 56.8,
+            "height": 58.7
+          },
+          "spark_plug": {
+            "x": 350.5,
+            "y": 282.5,
+            "width": 19,
+            "height": 55.3
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 398.29,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.291
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 351.1,
+          "y": 653.7,
+          "width": 17.8,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 398°",
+        "domText": "Sudut Poros Engkol 398°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 398.293,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 56,
+    "sec": 1.867,
+    "drivers": {
+      "crank_angle": {
+        "value": 404.797,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 269.1,
+          "y": 281.2,
+          "width": 186.9,
+          "height": 387
+        },
+        "parts": {
+          "piston": {
+            "x": 287.8,
+            "y": 396.8,
+            "width": 147.5,
+            "height": 56.6
+          },
+          "crank": {
+            "x": 319.1,
+            "y": 554.6,
+            "width": 98,
+            "height": 100.2
+          },
+          "intake_valve": {
+            "x": 303.7,
+            "y": 281.3,
+            "width": 54.3,
+            "height": 59.6
+          },
+          "exhaust_valve": {
+            "x": 361.9,
+            "y": 281.4,
+            "width": 54.6,
+            "height": 59
+          },
+          "spark_plug": {
+            "x": 350.9,
+            "y": 281.4,
+            "width": 18.2,
+            "height": 55.5
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 404.8,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.238
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 351.5,
+          "y": 654.2,
+          "width": 17,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 405°",
+        "domText": "Sudut Poros Engkol 405°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 404.797,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 64,
+    "sec": 2.133,
+    "drivers": {
+      "crank_angle": {
+        "value": 411.301,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 276.6,
+          "y": 279.2,
+          "width": 172.8,
+          "height": 387.7
+        },
+        "parts": {
+          "piston": {
+            "x": 293.7,
+            "y": 401.9,
+            "width": 136.3,
+            "height": 56.3
+          },
+          "crank": {
+            "x": 320.8,
+            "y": 560,
+            "width": 99.9,
+            "height": 94.2
+          },
+          "intake_valve": {
+            "x": 304.7,
+            "y": 279.4,
+            "width": 49.9,
+            "height": 59.8
+          },
+          "exhaust_valve": {
+            "x": 365.2,
+            "y": 279.5,
+            "width": 50.9,
+            "height": 59.4
+          },
+          "spark_plug": {
+            "x": 351.6,
+            "y": 279.5,
+            "width": 16.8,
+            "height": 55.9
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 411.3,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.179
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 352.2,
+          "y": 654.9,
+          "width": 15.7,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 411°",
+        "domText": "Sudut Poros Engkol 411°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 411.301,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 72,
+    "sec": 2.4,
+    "drivers": {
+      "crank_angle": {
+        "value": 417.805,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 280.9,
+          "y": 276.3,
+          "width": 157.2,
+          "height": 388.4
+        },
+        "parts": {
+          "piston": {
+            "x": 298.3,
+            "y": 407.2,
+            "width": 122.7,
+            "height": 55.6
+          },
+          "crank": {
+            "x": 323.3,
+            "y": 566.8,
+            "width": 98.7,
+            "height": 86.4
+          },
+          "intake_valve": {
+            "x": 306,
+            "y": 276.6,
+            "width": 45,
+            "height": 60.1
+          },
+          "exhaust_valve": {
+            "x": 369.3,
+            "y": 276.6,
+            "width": 44.5,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 352.6,
+            "y": 276.6,
+            "width": 14.7,
+            "height": 56.4
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 417.8,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.116
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 353.1,
+          "y": 656,
+          "width": 13.7,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 418°",
+        "domText": "Sudut Poros Engkol 418°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 417.805,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 80,
+    "sec": 2.667,
+    "drivers": {
+      "crank_angle": {
+        "value": 424.309,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 268.5,
+          "y": 279.8,
+          "width": 177.2,
+          "height": 385.6
+        },
+        "parts": {
+          "piston": {
+            "x": 288.4,
+            "y": 414.7,
+            "width": 139.5,
+            "height": 57.4
+          },
+          "crank": {
+            "x": 321.5,
+            "y": 571.4,
+            "width": 104.4,
+            "height": 82.4
+          },
+          "intake_valve": {
+            "x": 303.7,
+            "y": 280,
+            "width": 52,
+            "height": 59.3
+          },
+          "exhaust_valve": {
+            "x": 364.4,
+            "y": 280,
+            "width": 51.3,
+            "height": 59.8
+          },
+          "spark_plug": {
+            "x": 351.4,
+            "y": 280.1,
+            "width": 17.2,
+            "height": 55.8
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 424.31,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 2.051
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 351.9,
+          "y": 654.7,
+          "width": 16.1,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 424°",
+        "domText": "Sudut Poros Engkol 424°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 424.309,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 88,
+    "sec": 2.933,
+    "drivers": {
+      "crank_angle": {
+        "value": 430.813,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 261.5,
+          "y": 282,
+          "width": 192.5,
+          "height": 382.9
+        },
+        "parts": {
+          "piston": {
+            "x": 282.8,
+            "y": 421.7,
+            "width": 151.5,
+            "height": 58.8
+          },
+          "crank": {
+            "x": 321.8,
+            "y": 575.2,
+            "width": 105.9,
+            "height": 78.6
+          },
+          "intake_valve": {
+            "x": 303.6,
+            "y": 282.1,
+            "width": 56.1,
+            "height": 58.8
+          },
+          "exhaust_valve": {
+            "x": 360.3,
+            "y": 282.1,
+            "width": 56.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 350.6,
+            "y": 282.1,
+            "width": 18.7,
+            "height": 55.4
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 430.81,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.985
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 351.2,
+          "y": 653.9,
+          "width": 17.5,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 431°",
+        "domText": "Sudut Poros Engkol 431°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 430.813,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 96,
+    "sec": 3.2,
+    "drivers": {
+      "crank_angle": {
+        "value": 437.317,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 258.1,
+          "y": 283.1,
+          "width": 200.6,
+          "height": 380.4
+        },
+        "parts": {
+          "piston": {
+            "x": 280.1,
+            "y": 428.3,
+            "width": 157.8,
+            "height": 59.9
+          },
+          "crank": {
+            "x": 323.2,
+            "y": 576.8,
+            "width": 104,
+            "height": 76.1
+          },
+          "intake_valve": {
+            "x": 304.5,
+            "y": 283.2,
+            "width": 58.2,
+            "height": 58.4
+          },
+          "exhaust_valve": {
+            "x": 357.2,
+            "y": 283.2,
+            "width": 58.8,
+            "height": 59.5
+          },
+          "spark_plug": {
+            "x": 350.2,
+            "y": 283.2,
+            "width": 19.5,
+            "height": 55.2
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 437.32,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.918
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.8,
+          "y": 653.5,
+          "width": 18.3,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 437°",
+        "domText": "Sudut Poros Engkol 437°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 437.317,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 104,
+    "sec": 3.467,
+    "drivers": {
+      "crank_angle": {
+        "value": 443.821,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.7,
+          "y": 283.7,
+          "width": 204.6,
+          "height": 377.6
+        },
+        "parts": {
+          "piston": {
+            "x": 279,
+            "y": 434.7,
+            "width": 160.8,
+            "height": 60.7
+          },
+          "crank": {
+            "x": 325.2,
+            "y": 579.1,
+            "width": 100.4,
+            "height": 72.3
+          },
+          "intake_valve": {
+            "x": 305.8,
+            "y": 283.8,
+            "width": 59.2,
+            "height": 58.3
+          },
+          "exhaust_valve": {
+            "x": 354.9,
+            "y": 283.7,
+            "width": 60.1,
+            "height": 59.5
+          },
+          "spark_plug": {
+            "x": 350,
+            "y": 283.8,
+            "width": 19.9,
+            "height": 55.1
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 443.82,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.852
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.6,
+          "y": 653.3,
+          "width": 18.7,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 444°",
+        "domText": "Sudut Poros Engkol 444°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 443.821,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 112,
+    "sec": 3.733,
+    "drivers": {
+      "crank_angle": {
+        "value": 450.325,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.3,
+          "y": 283.9,
+          "width": 206.2,
+          "height": 375
+        },
+        "parts": {
+          "piston": {
+            "x": 278.7,
+            "y": 440.8,
+            "width": 161.9,
+            "height": 61.3
+          },
+          "crank": {
+            "x": 327.2,
+            "y": 581.6,
+            "width": 96.2,
+            "height": 67.8
+          },
+          "intake_valve": {
+            "x": 307,
+            "y": 284,
+            "width": 59.5,
+            "height": 58.2
+          },
+          "exhaust_valve": {
+            "x": 353.3,
+            "y": 284,
+            "width": 60.8,
+            "height": 59.5
+          },
+          "spark_plug": {
+            "x": 350,
+            "y": 284,
+            "width": 20,
+            "height": 55.1
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 450.33,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.789
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.6,
+          "y": 653.2,
+          "width": 18.9,
+          "height": 56.2
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 450°",
+        "domText": "Sudut Poros Engkol 450°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 450.325,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 120,
+    "sec": 4,
+    "drivers": {
+      "crank_angle": {
+        "value": 456.829,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.3,
+          "y": 284,
+          "width": 206.8,
+          "height": 377.8
+        },
+        "parts": {
+          "piston": {
+            "x": 278.7,
+            "y": 446.6,
+            "width": 162.3,
+            "height": 61.8
+          },
+          "crank": {
+            "x": 325.3,
+            "y": 578.7,
+            "width": 97.5,
+            "height": 73.9
+          },
+          "intake_valve": {
+            "x": 307.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 352.2,
+            "y": 284,
+            "width": 61,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 456.83,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.728
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.2,
+          "width": 18.9,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 457°",
+        "domText": "Sudut Poros Engkol 457°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 456.829,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 128,
+    "sec": 4.267,
+    "drivers": {
+      "crank_angle": {
+        "value": 463.333,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.4,
+          "y": 284,
+          "width": 206.9,
+          "height": 380.2
+        },
+        "parts": {
+          "piston": {
+            "x": 278.8,
+            "y": 452,
+            "width": 162.3,
+            "height": 62.3
+          },
+          "crank": {
+            "x": 323.8,
+            "y": 576.1,
+            "width": 98.2,
+            "height": 79
+          },
+          "intake_valve": {
+            "x": 308.5,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.7,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 463.33,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.671
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 463°",
+        "domText": "Sudut Poros Engkol 463°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 463.333,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 136,
+    "sec": 4.533,
+    "drivers": {
+      "crank_angle": {
+        "value": 469.837,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 382.2
+        },
+        "parts": {
+          "piston": {
+            "x": 278.9,
+            "y": 457.1,
+            "width": 162.2,
+            "height": 62.7
+          },
+          "crank": {
+            "x": 322.5,
+            "y": 574,
+            "width": 98.4,
+            "height": 83
+          },
+          "intake_valve": {
+            "x": 308.8,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.4,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 469.84,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.618
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 470°",
+        "domText": "Sudut Poros Engkol 470°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 469.837,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 144,
+    "sec": 4.8,
+    "drivers": {
+      "crank_angle": {
+        "value": 476.341,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 387.4
+        },
+        "parts": {
+          "piston": {
+            "x": 278.9,
+            "y": 461.6,
+            "width": 162.1,
+            "height": 63.1
+          },
+          "crank": {
+            "x": 321.5,
+            "y": 572.3,
+            "width": 98,
+            "height": 89.5
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 476.34,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.57
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 476°",
+        "domText": "Sudut Poros Engkol 476°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 476.341,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 152,
+    "sec": 5.067,
+    "drivers": {
+      "crank_angle": {
+        "value": 482.846,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 393.3
+        },
+        "parts": {
+          "piston": {
+            "x": 279,
+            "y": 465.8,
+            "width": 162,
+            "height": 63.5
+          },
+          "crank": {
+            "x": 320.8,
+            "y": 571.1,
+            "width": 96.8,
+            "height": 96
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 482.85,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.526
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 483°",
+        "domText": "Sudut Poros Engkol 483°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 482.846,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 160,
+    "sec": 5.333,
+    "drivers": {
+      "crank_angle": {
+        "value": 489.35,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 398.6
+        },
+        "parts": {
+          "piston": {
+            "x": 279,
+            "y": 469.4,
+            "width": 161.9,
+            "height": 63.8
+          },
+          "crank": {
+            "x": 320.3,
+            "y": 570.5,
+            "width": 94.7,
+            "height": 101.3
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 489.35,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.487
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 489°",
+        "domText": "Sudut Poros Engkol 489°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 489.35,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 168,
+    "sec": 5.6,
+    "drivers": {
+      "crank_angle": {
+        "value": 495.854,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 403.2
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 472.6,
+            "width": 161.9,
+            "height": 64.1
+          },
+          "crank": {
+            "x": 320.2,
+            "y": 570.3,
+            "width": 91.8,
+            "height": 105.4
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 495.85,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.454
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 496°",
+        "domText": "Sudut Poros Engkol 496°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 495.854,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 176,
+    "sec": 5.867,
+    "drivers": {
+      "crank_angle": {
+        "value": 502.358,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 407.2
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 475.3,
+            "width": 161.8,
+            "height": 64.3
+          },
+          "crank": {
+            "x": 320.4,
+            "y": 570.6,
+            "width": 88.1,
+            "height": 108.1
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 502.36,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.425
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 502°",
+        "domText": "Sudut Poros Engkol 502°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 502.358,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 184,
+    "sec": 6.133,
+    "drivers": {
+      "crank_angle": {
+        "value": 508.862,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 410.4
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 477.6,
+            "width": 161.8,
+            "height": 64.5
+          },
+          "crank": {
+            "x": 320.9,
+            "y": 571.4,
+            "width": 83.7,
+            "height": 109.5
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 508.86,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.401
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 509°",
+        "domText": "Sudut Poros Engkol 509°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 508.862,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 192,
+    "sec": 6.4,
+    "drivers": {
+      "crank_angle": {
+        "value": 515.366,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 412.8
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 479.4,
+            "width": 161.7,
+            "height": 64.6
+          },
+          "crank": {
+            "x": 321.8,
+            "y": 572.7,
+            "width": 78.6,
+            "height": 109.6
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 515.37,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.382
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 515°",
+        "domText": "Sudut Poros Engkol 515°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 515.366,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 200,
+    "sec": 6.667,
+    "drivers": {
+      "crank_angle": {
+        "value": 521.87,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 414.4
+        },
+        "parts": {
+          "piston": {
+            "x": 279.2,
+            "y": 480.8,
+            "width": 161.7,
+            "height": 64.7
+          },
+          "crank": {
+            "x": 322.9,
+            "y": 574.5,
+            "width": 74.5,
+            "height": 108.7
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 521.87,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.367
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 522°",
+        "domText": "Sudut Poros Engkol 522°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 521.87,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 208,
+    "sec": 6.933,
+    "drivers": {
+      "crank_angle": {
+        "value": 528.374,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 415.2
+        },
+        "parts": {
+          "piston": {
+            "x": 279.2,
+            "y": 481.8,
+            "width": 161.7,
+            "height": 64.8
+          },
+          "crank": {
+            "x": 324.3,
+            "y": 576.7,
+            "width": 71.6,
+            "height": 106.9
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 528.37,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.357
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 528°",
+        "domText": "Sudut Poros Engkol 528°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 528.374,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 216,
+    "sec": 7.2,
+    "drivers": {
+      "crank_angle": {
+        "value": 534.878,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 415.1
+        },
+        "parts": {
+          "piston": {
+            "x": 279.2,
+            "y": 482.3,
+            "width": 161.7,
+            "height": 64.9
+          },
+          "crank": {
+            "x": 326,
+            "y": 579.3,
+            "width": 68.1,
+            "height": 103.7
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 534.88,
+          "stroke_phase": "usaha",
+          "intake_valve": "closed",
+          "exhaust_valve": "closed",
+          "spark": "off",
+          "piston_y": 1.351
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 653.1,
+          "width": 19,
+          "height": 56.1
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": -1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 535°",
+        "domText": "Sudut Poros Engkol 535°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 534.878,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 224,
+    "sec": 7.467,
+    "drivers": {
+      "crank_angle": {
+        "value": 541.382,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 414.7
+        },
+        "parts": {
+          "piston": {
+            "x": 279.2,
+            "y": 482.4,
+            "width": 161.7,
+            "height": 64.9
+          },
+          "crank": {
+            "x": 327.1,
+            "y": 581,
+            "width": 65.9,
+            "height": 101.3
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 284.8,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 541.38,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.35
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 541°",
+        "domText": "Sudut Poros Engkol 541°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 541.382,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 232,
+    "sec": 7.733,
+    "drivers": {
+      "crank_angle": {
+        "value": 547.886,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 415.2
+        },
+        "parts": {
+          "piston": {
+            "x": 279.2,
+            "y": 482.1,
+            "width": 161.7,
+            "height": 64.9
+          },
+          "crank": {
+            "x": 325.3,
+            "y": 578.2,
+            "width": 69.7,
+            "height": 105.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 288.1,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 547.89,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.353
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 548°",
+        "domText": "Sudut Poros Engkol 548°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 547.886,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 240,
+    "sec": 8,
+    "drivers": {
+      "crank_angle": {
+        "value": 554.39,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 415
+        },
+        "parts": {
+          "piston": {
+            "x": 279.2,
+            "y": 481.4,
+            "width": 161.7,
+            "height": 64.8
+          },
+          "crank": {
+            "x": 323.7,
+            "y": 575.7,
+            "width": 72.9,
+            "height": 107.8
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 291.3,
+            "width": 61.1,
+            "height": 59.7
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 554.39,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.361
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 554°",
+        "domText": "Sudut Poros Engkol 554°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 554.39,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 248,
+    "sec": 8.267,
+    "drivers": {
+      "crank_angle": {
+        "value": 560.894,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 413.9
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 480.3,
+            "width": 161.7,
+            "height": 64.7
+          },
+          "crank": {
+            "x": 322.4,
+            "y": 573.7,
+            "width": 75.6,
+            "height": 109.1
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 294.4,
+            "width": 61.1,
+            "height": 59.7
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 560.89,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.373
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 561°",
+        "domText": "Sudut Poros Engkol 561°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 560.894,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 256,
+    "sec": 8.533,
+    "drivers": {
+      "crank_angle": {
+        "value": 567.398,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 411.9
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 478.7,
+            "width": 161.7,
+            "height": 64.6
+          },
+          "crank": {
+            "x": 318.4,
+            "y": 571.6,
+            "width": 80.6,
+            "height": 109.5
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 297.4,
+            "width": 61,
+            "height": 59.8
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 567.4,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.389
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 567°",
+        "domText": "Sudut Poros Engkol 567°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 567.398,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 264,
+    "sec": 8.8,
+    "drivers": {
+      "crank_angle": {
+        "value": 573.902,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 409.2
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 476.7,
+            "width": 161.8,
+            "height": 64.4
+          },
+          "crank": {
+            "x": 314.5,
+            "y": 570,
+            "width": 85.3,
+            "height": 108.6
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 300.2,
+            "width": 61,
+            "height": 59.9
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 573.9,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.411
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 574°",
+        "domText": "Sudut Poros Engkol 574°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 573.902,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 272,
+    "sec": 9.067,
+    "drivers": {
+      "crank_angle": {
+        "value": 580.407,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 405.6
+        },
+        "parts": {
+          "piston": {
+            "x": 279.1,
+            "y": 474.2,
+            "width": 161.8,
+            "height": 64.2
+          },
+          "crank": {
+            "x": 311.1,
+            "y": 568.8,
+            "width": 89.1,
+            "height": 106.4
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 302.8,
+            "width": 61,
+            "height": 59.9
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 580.41,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.437
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 580°",
+        "domText": "Sudut Poros Engkol 580°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 580.407,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 280,
+    "sec": 9.333,
+    "drivers": {
+      "crank_angle": {
+        "value": 586.911,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 401.3
+        },
+        "parts": {
+          "piston": {
+            "x": 279,
+            "y": 471.3,
+            "width": 161.9,
+            "height": 63.9
+          },
+          "crank": {
+            "x": 308,
+            "y": 568.2,
+            "width": 92.2,
+            "height": 102.9
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 305.2,
+            "width": 61,
+            "height": 60
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 586.91,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.468
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 587°",
+        "domText": "Sudut Poros Engkol 587°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 586.911,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 288,
+    "sec": 9.6,
+    "drivers": {
+      "crank_angle": {
+        "value": 593.415,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 396.4
+        },
+        "parts": {
+          "piston": {
+            "x": 279,
+            "y": 467.9,
+            "width": 162,
+            "height": 63.7
+          },
+          "crank": {
+            "x": 305.5,
+            "y": 568.2,
+            "width": 94.5,
+            "height": 98.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 307.3,
+            "width": 61,
+            "height": 60
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 593.41,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.503
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 593°",
+        "domText": "Sudut Poros Engkol 593°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 593.415,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 296,
+    "sec": 9.867,
+    "drivers": {
+      "crank_angle": {
+        "value": 599.919,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 390.8
+        },
+        "parts": {
+          "piston": {
+            "x": 279,
+            "y": 464.1,
+            "width": 162.1,
+            "height": 63.3
+          },
+          "crank": {
+            "x": 303.5,
+            "y": 568.6,
+            "width": 95.9,
+            "height": 92.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 309.1,
+            "width": 61,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 599.92,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.544
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 600°",
+        "domText": "Sudut Poros Engkol 600°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 599.919,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 304,
+    "sec": 10.133,
+    "drivers": {
+      "crank_angle": {
+        "value": 606.423,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 384.7
+        },
+        "parts": {
+          "piston": {
+            "x": 278.9,
+            "y": 459.8,
+            "width": 162.1,
+            "height": 63
+          },
+          "crank": {
+            "x": 302,
+            "y": 569.6,
+            "width": 96.5,
+            "height": 85.1
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 310.6,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 606.42,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.59
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 606°",
+        "domText": "Sudut Poros Engkol 606°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 606.423,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 312,
+    "sec": 10.4,
+    "drivers": {
+      "crank_angle": {
+        "value": 612.927,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 381.4
+        },
+        "parts": {
+          "piston": {
+            "x": 278.9,
+            "y": 455,
+            "width": 162.2,
+            "height": 62.6
+          },
+          "crank": {
+            "x": 301,
+            "y": 571,
+            "width": 96.2,
+            "height": 80.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 311.7,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 612.93,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.64
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 613°",
+        "domText": "Sudut Poros Engkol 613°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 612.927,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 320,
+    "sec": 10.667,
+    "drivers": {
+      "crank_angle": {
+        "value": 619.431,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 379.2
+        },
+        "parts": {
+          "piston": {
+            "x": 278.8,
+            "y": 449.8,
+            "width": 162.4,
+            "height": 62.1
+          },
+          "crank": {
+            "x": 300.6,
+            "y": 573,
+            "width": 95,
+            "height": 75.8
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 312.5,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 619.43,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.695
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 619°",
+        "domText": "Sudut Poros Engkol 619°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 619.431,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 328,
+    "sec": 10.933,
+    "drivers": {
+      "crank_angle": {
+        "value": 625.935,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 376.6
+        },
+        "parts": {
+          "piston": {
+            "x": 278.8,
+            "y": 444.2,
+            "width": 162.5,
+            "height": 61.6
+          },
+          "crank": {
+            "x": 300.8,
+            "y": 575.4,
+            "width": 93.1,
+            "height": 70.5
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 312.9,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 625.93,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.753
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 626°",
+        "domText": "Sudut Poros Engkol 626°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 625.935,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 336,
+    "sec": 11.2,
+    "drivers": {
+      "crank_angle": {
+        "value": 632.439,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 375.9
+        },
+        "parts": {
+          "piston": {
+            "x": 278.7,
+            "y": 438.3,
+            "width": 162.6,
+            "height": 61.1
+          },
+          "crank": {
+            "x": 300.9,
+            "y": 576.1,
+            "width": 92.4,
+            "height": 69.1
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 312.9,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 632.44,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.815
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 632°",
+        "domText": "Sudut Poros Engkol 632°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 632.439,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 344,
+    "sec": 11.467,
+    "drivers": {
+      "crank_angle": {
+        "value": 638.943,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 378.6
+        },
+        "parts": {
+          "piston": {
+            "x": 278.6,
+            "y": 432.1,
+            "width": 162.7,
+            "height": 60.6
+          },
+          "crank": {
+            "x": 300.6,
+            "y": 573.5,
+            "width": 94.6,
+            "height": 74.6
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 312.6,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 638.94,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.88
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 639°",
+        "domText": "Sudut Poros Engkol 639°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 638.943,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 352,
+    "sec": 11.733,
+    "drivers": {
+      "crank_angle": {
+        "value": 645.447,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 380.8
+        },
+        "parts": {
+          "piston": {
+            "x": 278.6,
+            "y": 425.8,
+            "width": 162.9,
+            "height": 60.1
+          },
+          "crank": {
+            "x": 300.9,
+            "y": 571.5,
+            "width": 96,
+            "height": 79.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 311.9,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 645.45,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 1.946
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 645°",
+        "domText": "Sudut Poros Engkol 645°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 645.447,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 360,
+    "sec": 12,
+    "drivers": {
+      "crank_angle": {
+        "value": 651.951,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 382.7
+        },
+        "parts": {
+          "piston": {
+            "x": 278.5,
+            "y": 419.4,
+            "width": 163,
+            "height": 59.5
+          },
+          "crank": {
+            "x": 301.7,
+            "y": 569.5,
+            "width": 96.5,
+            "height": 83.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 310.9,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 651.95,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.013
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 652°",
+        "domText": "Sudut Poros Engkol 652°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 651.951,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 368,
+    "sec": 12.267,
+    "drivers": {
+      "crank_angle": {
+        "value": 658.455,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 384.1
+        },
+        "parts": {
+          "piston": {
+            "x": 278.4,
+            "y": 413,
+            "width": 163.1,
+            "height": 59
+          },
+          "crank": {
+            "x": 303,
+            "y": 563.9,
+            "width": 96.2,
+            "height": 90.4
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 309.5,
+            "width": 60.9,
+            "height": 60.1
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 658.46,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.079
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 658°",
+        "domText": "Sudut Poros Engkol 658°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 658.455,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 376,
+    "sec": 12.533,
+    "drivers": {
+      "crank_angle": {
+        "value": 664.959,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 385.1
+        },
+        "parts": {
+          "piston": {
+            "x": 278.4,
+            "y": 406.9,
+            "width": 163.3,
+            "height": 58.4
+          },
+          "crank": {
+            "x": 304.9,
+            "y": 558.9,
+            "width": 95.1,
+            "height": 96.5
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 307.8,
+            "width": 61,
+            "height": 60
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 664.96,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.143
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 665°",
+        "domText": "Sudut Poros Engkol 665°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 664.959,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 384,
+    "sec": 12.8,
+    "drivers": {
+      "crank_angle": {
+        "value": 671.463,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 385.6
+        },
+        "parts": {
+          "piston": {
+            "x": 278.3,
+            "y": 401,
+            "width": 163.4,
+            "height": 57.9
+          },
+          "crank": {
+            "x": 307.3,
+            "y": 554.5,
+            "width": 93,
+            "height": 101.4
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 305.8,
+            "width": 61,
+            "height": 60
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 671.46,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.204
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 671°",
+        "domText": "Sudut Poros Engkol 671°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 671.463,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 392,
+    "sec": 13.067,
+    "drivers": {
+      "crank_angle": {
+        "value": 677.967,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 385.6
+        },
+        "parts": {
+          "piston": {
+            "x": 278.2,
+            "y": 395.5,
+            "width": 163.5,
+            "height": 57.4
+          },
+          "crank": {
+            "x": 310.2,
+            "y": 550.8,
+            "width": 90.2,
+            "height": 105.2
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 303.5,
+            "width": 61,
+            "height": 59.9
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 677.97,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.261
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 678°",
+        "domText": "Sudut Poros Engkol 678°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 677.967,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 400,
+    "sec": 13.333,
+    "drivers": {
+      "crank_angle": {
+        "value": 684.472,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 385.2
+        },
+        "parts": {
+          "piston": {
+            "x": 278.2,
+            "y": 390.6,
+            "width": 163.6,
+            "height": 57
+          },
+          "crank": {
+            "x": 313.5,
+            "y": 547.8,
+            "width": 86.5,
+            "height": 107.7
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 300.9,
+            "width": 61,
+            "height": 59.9
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 684.47,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.312
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 684°",
+        "domText": "Sudut Poros Engkol 684°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 684.472,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 408,
+    "sec": 13.6,
+    "drivers": {
+      "crank_angle": {
+        "value": 690.976,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 384.2
+        },
+        "parts": {
+          "piston": {
+            "x": 278.2,
+            "y": 386.3,
+            "width": 163.7,
+            "height": 56.6
+          },
+          "crank": {
+            "x": 317.3,
+            "y": 545.6,
+            "width": 82.1,
+            "height": 108.8
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 298.1,
+            "width": 61,
+            "height": 59.8
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 690.98,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.356
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 691°",
+        "domText": "Sudut Poros Engkol 691°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 690.976,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 416,
+    "sec": 13.867,
+    "drivers": {
+      "crank_angle": {
+        "value": 697.48,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 382.8
+        },
+        "parts": {
+          "piston": {
+            "x": 278.1,
+            "y": 382.8,
+            "width": 163.8,
+            "height": 56.3
+          },
+          "crank": {
+            "x": 321.4,
+            "y": 544.2,
+            "width": 77,
+            "height": 108.7
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 295.2,
+            "width": 61.1,
+            "height": 59.8
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 697.48,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.393
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 697°",
+        "domText": "Sudut Poros Engkol 697°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 697.48,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 424,
+    "sec": 14.133,
+    "drivers": {
+      "crank_angle": {
+        "value": 703.984,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 381
+        },
+        "parts": {
+          "piston": {
+            "x": 278.1,
+            "y": 380.1,
+            "width": 163.8,
+            "height": 56.1
+          },
+          "crank": {
+            "x": 323.2,
+            "y": 543.2,
+            "width": 73.9,
+            "height": 107.7
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 292.1,
+            "width": 61.1,
+            "height": 59.7
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 703.98,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.421
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 704°",
+        "domText": "Sudut Poros Engkol 704°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 703.984,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 432,
+    "sec": 14.4,
+    "drivers": {
+      "crank_angle": {
+        "value": 710.488,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 378.8
+        },
+        "parts": {
+          "piston": {
+            "x": 278.1,
+            "y": 378.3,
+            "width": 163.9,
+            "height": 55.9
+          },
+          "crank": {
+            "x": 324.7,
+            "y": 542.9,
+            "width": 70.9,
+            "height": 105.4
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 288.9,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 710.49,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.44
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 710°",
+        "domText": "Sudut Poros Engkol 710°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 710.488,
+        "claimRef": "C2"
+      }
+    ]
+  },
+  {
+    "frame": 440,
+    "sec": 14.667,
+    "drivers": {
+      "crank_angle": {
+        "value": 716.992,
+        "unit": "°"
+      }
+    },
+    "entities": [
+      {
+        "id": "piston_crank",
+        "role": "focus",
+        "bbox": {
+          "x": 256.5,
+          "y": 284,
+          "width": 207,
+          "height": 376.2
+        },
+        "parts": {
+          "piston": {
+            "x": 278.1,
+            "y": 377.4,
+            "width": 163.9,
+            "height": 55.9
+          },
+          "crank": {
+            "x": 326.5,
+            "y": 543.6,
+            "width": 67.2,
+            "height": 101.9
+          },
+          "intake_valve": {
+            "x": 308.9,
+            "y": 284.1,
+            "width": 59.6,
+            "height": 58.1
+          },
+          "exhaust_valve": {
+            "x": 351.3,
+            "y": 285.6,
+            "width": 61.1,
+            "height": 59.6
+          },
+          "spark_plug": {
+            "x": 349.9,
+            "y": 284.1,
+            "width": 20.1,
+            "height": 55
+          }
+        },
+        "partStates": {
+          "crank_angle_deg": 716.99,
+          "stroke_phase": "buang",
+          "intake_valve": "closed",
+          "exhaust_valve": "open",
+          "spark": "off",
+          "piston_y": 2.449
+        },
+        "geometry": {
+          "rod_top_gap": 0,
+          "rod_bottom_gap": 0,
+          "piston_inside_cylinder": true
+        }
+      },
+      {
+        "id": "motion_arrow",
+        "role": "prop",
+        "bbox": {
+          "x": 350.5,
+          "y": 601,
+          "width": 19.1,
+          "height": 56.3
+        },
+        "partStates": {
+          "arrow_dir_x": 0,
+          "arrow_dir_y": 1,
+          "arrow_dir_z": 0,
+          "bind_to_part": "piston",
+          "arrow_bound": true
+        }
+      }
+    ],
+    "hud": [
+      {
+        "id": "S3_H1",
+        "hud_id": "S3_H1",
+        "component": "Callout",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 740,
+          "width": 560,
+          "height": 48
+        },
+        "text": "Usaha & Buang",
+        "domText": "Usaha & Buang",
+        "truncated": false,
+        "claimRef": "C9"
+      },
+      {
+        "id": "S3_H2",
+        "hud_id": "S3_H2",
+        "component": "StatCounter",
+        "zone": "callout",
+        "bbox": {
+          "x": 48,
+          "y": 800,
+          "width": 560,
+          "height": 63
+        },
+        "text": "Sudut Poros Engkol: 717°",
+        "domText": "Sudut Poros Engkol 717°",
+        "truncated": false,
+        "driverName": "crank_angle",
+        "numericValue": 716.992,
+        "claimRef": "C2"
+      }
+    ]
+  }
+]

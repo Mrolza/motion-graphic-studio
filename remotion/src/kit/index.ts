@@ -57,6 +57,7 @@ export { WheelsetOnRail, type WheelsetOnRailProps } from './assemblies/WheelsetO
 export { RailCrossSection, type RailCrossSectionProps } from './assemblies/RailCrossSection';
 export { EngineBlock, type EngineBlockProps } from './assemblies/EngineBlock';
 export {
+  PISTON_CRANK_FOCUS_BOX,
   PistonCrankAssembly,
   type PistonCrankAssemblyProps,
 } from './assemblies/PistonCrankAssembly';

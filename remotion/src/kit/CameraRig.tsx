@@ -62,7 +62,7 @@ export const CameraRig: React.FC<CameraRigProps> = ({
   padding = 1.45,
   elevationDeg = 18,
 }) => {
-  const { camera, size } = useThree();
+  const { camera, size, scene } = useThree();
   const { sec } = useSceneTime();
   const p = getLocalProgress(sec, startSec, durationSec, easing);
 
@@ -79,14 +79,40 @@ export const CameraRig: React.FC<CameraRigProps> = ({
     const lookY = lookFrom[1] + (lookTo[1] - lookFrom[1]) * p + framingY;
     const lookZ = lookFrom[2] + (lookTo[2] - lookFrom[2]) * p;
 
-    if (mode === 'frameEntities' && focusBox) {
-      const safePad = Math.max(1.24, padding);
+    if (mode === 'frameEntities' && (focusBox || scene)) {
+      const measured = new THREE.Box3();
+      let hasMeasured = false;
+      scene.traverse((obj) => {
+        if (obj.userData?.telemetryEntityId && obj.userData?.telemetryRole !== 'prop') {
+          obj.updateWorldMatrix(true, true);
+          const b = new THREE.Box3().setFromObject(obj);
+          if (!b.isEmpty()) {
+            measured.union(b);
+            hasMeasured = true;
+          }
+        }
+      });
+
+      let effectiveBox = focusBox;
+      if (hasMeasured) {
+        const mCenter = new THREE.Vector3();
+        const mSize = new THREE.Vector3();
+        measured.getCenter(mCenter);
+        measured.getSize(mSize);
+        effectiveBox = {
+          center: [mCenter.x, mCenter.y, mCenter.z],
+          size: [mSize.x, mSize.y, mSize.z],
+        };
+      }
+      if (!effectiveBox) return;
+
+      const safePad = Math.max(1.18, padding);
       const aspect = size.width / Math.max(1, size.height);
       const vFovRad = (fov * Math.PI) / 180;
       const hFovRad = 2 * Math.atan(Math.tan(vFovRad / 2) * aspect);
-      const halfW = focusBox.size[0] * 0.5 * safePad;
-      const halfH = focusBox.size[1] * 0.5 * safePad;
-      const halfD = focusBox.size[2] * 0.5 * safePad;
+      const halfW = effectiveBox.size[0] * 0.5 * safePad;
+      const halfH = effectiveBox.size[1] * 0.5 * safePad;
+      const halfD = effectiveBox.size[2] * 0.5 * safePad;
       const azimRad = ((startAngleDeg + (endAngleDeg - startAngleDeg) * p) * Math.PI) / 180;
       const elevRad = (elevationDeg * Math.PI) / 180;
 
@@ -94,21 +120,26 @@ export const CameraRig: React.FC<CameraRigProps> = ({
       const projHalfW = halfW * Math.abs(Math.cos(azimRad)) + halfD * Math.abs(Math.sin(azimRad));
       const safeProjHalfW = Math.max(projHalfW, Math.hypot(halfW, halfD) * 0.72);
       const projFrontD = halfW * Math.abs(Math.sin(azimRad)) + halfD * Math.abs(Math.cos(azimRad));
-      const freeZoneHeightRatio = 0.41;
+      const freeZoneHeightRatio = 0.53;
       const distV = halfH / (Math.tan(vFovRad / 2) * freeZoneHeightRatio) + projFrontD;
       const distH = safeProjHalfW / (Math.tan(hFovRad / 2) * 0.94) + projFrontD;
       const dist = Math.max(distV, distH);
 
-      // Shift lookAt slightly DOWN so the 3D subject projects into the upper-middle free zone (y ~ 240..780)
-      const freeZoneCenterShift = -dist * Math.tan(vFovRad / 2) * 0.12;
-      const aimY = focusBox.center[1] + freeZoneCenterShift;
+      // Shift lookAt slightly DOWN so the 3D subject projects into the upper-middle free zone (above bottom HUD)
+      const freeZoneCenterShift = -dist * Math.tan(vFovRad / 2) * 0.27;
+      const aimY = effectiveBox.center[1] + freeZoneCenterShift;
       camera.position.set(
-        focusBox.center[0] + Math.sin(azimRad) * Math.cos(elevRad) * dist,
+        effectiveBox.center[0] + Math.sin(azimRad) * Math.cos(elevRad) * dist,
         aimY + Math.sin(elevRad) * dist,
-        focusBox.center[2] + Math.cos(azimRad) * Math.cos(elevRad) * dist
+        effectiveBox.center[2] + Math.cos(azimRad) * Math.cos(elevRad) * dist
       );
-      camera.lookAt(focusBox.center[0], aimY, focusBox.center[2]);
+      camera.lookAt(effectiveBox.center[0], aimY, effectiveBox.center[2]);
       camera.updateMatrixWorld();
+      scene.traverse((obj) => {
+        if (typeof obj.userData?.telemetryResample === 'function') {
+          obj.userData.telemetryResample();
+        }
+      });
       return;
     } else if (mode === 'orbit') {
       const angleDeg = startAngleDeg + (endAngleDeg - startAngleDeg) * p;

@@ -5,6 +5,11 @@ import { valveStateFromCrankAngle } from '../drivers/kinematics';
 import { TelemetryEntity } from '../telemetry/TelemetryEntity';
 import { getThemeTokens, type PaletteId } from '../tokens/index';
 
+export const PISTON_CRANK_FOCUS_BOX = {
+  center: [0, 1.5, 0] as [number, number, number],
+  size: [1.5, 3.5, 1.5] as [number, number, number],
+};
+
 export interface PistonCrankAssemblyProps {
   /** Entity ID for telemetry and framing QC. Defaults to "piston_crank". */
   entityId?: string;

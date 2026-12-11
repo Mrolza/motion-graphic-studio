@@ -101,7 +101,7 @@ function buildScenePrompt(params: {
       : domain === 'engine'
       ? `   - "engine_block" (establishing/summary/cutaway): <Ground size={36} divisions={36} y={-0.55} /> + <EngineBlock entityId="engine_block" crankAngleDeg={driver.value} cutawayProgress={driver.progress} position={[0, 0.45, 0]} palette="blueprint-navy" /> + <CameraRig mode="frameEntities" focusBox={{ center: [0, 1.72, 0], size: [2.05, 3.15, 2.05] }} padding={1.25} /> (JANGAN taruh focusBox/padding di EngineBlock!).
    - "cylinder_section" (cross_section hisap/kompresi): <Ground size={36} divisions={36} y={-0.55} /> + <CylinderSection entityId="cylinder_section" view="section" crankAngleDeg={driver.value} position={[0, 0.35, 0]} palette="blueprint-navy" /> + <CameraRig mode="frameEntities" framing="portrait-center" focusBox={{ center: [0, 1.35, 0], size: [1.55, 3.25, 0.95] }} padding={1.45} startAngleDeg={0} endAngleDeg={0} elevationDeg={2} />.
-   - "piston_crank": <Ground size={36} divisions={36} y={-0.55} /> + <PistonCrankAssembly entityId="piston_crank" crankAngleDeg={driver.value} position={[0, 0.45, 0]} cutaway palette="blueprint-navy" /> + <CameraRig mode="frameEntities" framing="portrait-center" focusBox={{ center: [0, 0.95, 0], size: [1.45, 3.4, 1.45] }} padding={1.45} elevationDeg={12} />. Jika menampilkan panah gerak piston, WAJIB pakai <MotionArrow bindToPart="piston" velocity={[0, -Math.sin((driver.value * Math.PI) / 180), 0]} ... /> (DILARANG <Arrow3D>).`
+   - "piston_crank": <Ground size={36} divisions={36} y={-0.55} /> + <PistonCrankAssembly entityId="piston_crank" crankAngleDeg={driver.value} position={[0, 0.45, 0]} cutaway palette="blueprint-navy" /> + <CameraRig mode="frameEntities" framing="portrait-center" focusBox={PISTON_CRANK_FOCUS_BOX} padding={1.45} elevationDeg={12} /> (impor PISTON_CRANK_FOCUS_BOX dari '../../../kit', jangan menebak angka). Jika menampilkan panah gerak piston, WAJIB pakai <MotionArrow bindToPart="piston" velocity={[0, -Math.sin((driver.value * Math.PI) / 180), 0]} ... /> (DILARANG <Arrow3D>).`
       : `   - "suspension": <Ground size={36} divisions={36} y={0} /> + <Suspension entityId="suspension" phaseRad={driver.progress * Math.PI * 2} palette="blueprint-navy" />, CameraRig mode="frameEntities" focusBox={{ center: [0, 1, 0], size: [1.5, 2.2, 1.5] }} padding={1.25}.`;
 
   const overlayNote =
@@ -245,6 +245,7 @@ export async function runScenesStage(
         stage: 'S8',
         purpose: 'scene_gen',
         sceneId: sbScene.id,
+        projectDir,
         tracker: options?.tracker,
         onCallRecord: () => {
           s8Calls++;
@@ -321,6 +322,7 @@ export async function runScenesStage(
               stage: 'S9',
               purpose: 'scene_fix',
               sceneId: sbScene.id,
+              projectDir,
               tracker: options?.tracker,
               onCallRecord: () => {
                 s9Calls++;

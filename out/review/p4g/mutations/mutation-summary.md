@@ -29,7 +29,7 @@
 | mut25-c1-c7-regression | L1 | 1 | C1=verified, C7=verified |
 | mut26-a2-reparaphrase | L1 | 1 | repaired: Piston memampatkan campuran udara dan bahan bakar. |
 | mut27-step-missing | L0b | 4 | L0B_STEP_MISSING: langkah proses "Hisap" belum punya kalimat khusus dengan klaim verified bertanda step_id="Hisap" |
-| mut28-arrow-mismatch | mechanics | 1 | VIS_ARROW_DIRECTION_MISMATCH: panah "arrow" hanya cocok arah 0/1 frame (0.0% < 95%) terhadap "piston" |
+| mut28-arrow-mismatch | mechanics | 1 | VIS_ARROW_DIRECTION_MISMATCH: panah "arrow" hanya cocok arah 0/2 frame (0.0% < 95%) terhadap "piston" |
 | mut29-spellcheck-typo | L4 | 1 | TEXT_UNKNOWN_WORD: kata tak dikenal (Tegelincir) pada KineticTitle "S1_H1" |
 | mut30-publish-hedge-dropped | publish | 1 | L2_HEDGE_DROPPED: publish.md membuang kata lunak pada "Tanpa bentuk kerucut, roda akan melaju lurus." |
 | mut31-three-runs-zero-calls | cache | 1 | validated in p4eCalibration.test.ts (run2=0, run3=0) |

@@ -172,7 +172,7 @@ export function generateMockJson<T>(
         },
       };
     }
-  } else if (stage === 'S6') {
+  } else if (stage === 'S6' || (stage === 'S7' && purpose.includes('rewrite'))) {
     payload = {
       scenes: [
         { id: 'S1', lane: 'code_3d', shot_type: 'establishing', camera_move: 'orbit', duration_sec: 8, sentence_refs: ['S1.1', 'S1.2'], focus_entities: ['engine_block'], visible_parts: ['block'], driver: { name: 'crank_angle', unit: '°', from: 0, to: 180 }, hud: [{ component: 'KineticTitle', props: { title: 'Mesin Empat Tak', subtitle: 'Cara Kerja' }, claim_ref: 'C1' }], trigger_words: ['mesin'] },
@@ -182,7 +182,11 @@ export function generateMockJson<T>(
       ],
     };
   } else if (stage === 'S7') {
-    payload = { passed: true, issues: [] };
+    if (purpose === 'l5_semantic') {
+      payload = { items: [] };
+    } else {
+      payload = { consistent: true, issues: [] };
+    }
   } else {
     // S8/S9 scene code mock
     const sidMatch = prompt.match(/Scene_(S\d+)/);

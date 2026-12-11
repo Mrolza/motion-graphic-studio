@@ -206,6 +206,7 @@ Kembalikan JSON PERSIS mengikuti contoh struktur berikut (jangan ubah nama field
     const res = await llm(StoryboardSchema, prompt, {
       stage: 'S6',
       purpose: 'storyboard',
+      projectDir,
       tracker: options?.tracker,
       systemInstruction,
       onCallRecord: () => {

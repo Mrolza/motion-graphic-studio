@@ -104,15 +104,39 @@ export function analyzeArrowDirectionFromTelemetry(samples: TelemetrySample[]): 
     let firstMismatchRef = `f${hits[0]!.frame} (${hits[0]!.sec.toFixed(2)}s)`;
     let recordedMismatch = false;
 
-    for (let i = 1; i < hits.length; i++) {
-      const prevHit = hits[i - 1]!;
+    const startIdx = hits.length <= 3 ? 0 : 1;
+    for (let i = startIdx; i < hits.length; i++) {
+      const prevHit = hits[i - 1];
       const curHit = hits[i]!;
-      const prevP = pistonByFrame.get(prevHit.frame);
+      const nextHit = hits[i + 1];
       const curP = pistonByFrame.get(curHit.frame);
-      if (!prevP || !curP) continue;
-      const dt = curP.sec - prevP.sec;
-      if (dt <= 0) continue;
-      const v = (curP.y - prevP.y) / dt;
+      if (!curP) continue;
+      const prevP = prevHit ? pistonByFrame.get(prevHit.frame) : undefined;
+      const nextP = nextHit ? pistonByFrame.get(nextHit.frame) : undefined;
+
+      let v: number;
+      if (prevP && nextP && curP.sec > prevP.sec && nextP.sec > curP.sec) {
+        const dtPrev = curP.sec - prevP.sec;
+        const dtNext = nextP.sec - curP.sec;
+        const vPrev = (curP.y - prevP.y) / dtPrev;
+        const vNext = (nextP.y - curP.y) / dtNext;
+        // Skip turnaround intervals where piston velocity reverses sign between adjacent steps
+        if (
+          Math.abs(vPrev) > VELOCITY_THRESHOLD &&
+          Math.abs(vNext) > VELOCITY_THRESHOLD &&
+          Math.sign(vPrev) !== Math.sign(vNext)
+        ) {
+          continue;
+        }
+        v = (nextP.y - prevP.y) / (nextP.sec - prevP.sec);
+      } else if (prevP && curP.sec > prevP.sec) {
+        v = (curP.y - prevP.y) / (curP.sec - prevP.sec);
+      } else if (nextP && nextP.sec > curP.sec) {
+        v = (nextP.y - curP.y) / (nextP.sec - curP.sec);
+      } else {
+        continue;
+      }
+
       if (Math.abs(v) <= VELOCITY_THRESHOLD) continue;
 
       activeFrames++;

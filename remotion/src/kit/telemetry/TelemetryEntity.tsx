@@ -36,25 +36,35 @@ export const TelemetryEntity: React.FC<TelemetryEntityProps> = ({
   const { camera, size } = useThree();
 
   useLayoutEffect(() => {
-    if (!telemetry.enabled || !groupRef.current) return;
-    groupRef.current.updateWorldMatrix(true, true);
-    const box = new THREE.Box3().setFromObject(groupRef.current);
-    const bbox = projectBox3ToScreen(box, camera, size.width, size.height);
+    const sampleAndReport = () => {
+      if (!telemetry.enabled || !groupRef.current) return;
+      groupRef.current.updateWorldMatrix(true, true);
+      const box = new THREE.Box3().setFromObject(groupRef.current);
+      const bbox = projectBox3ToScreen(box, camera, size.width, size.height);
 
-    let parts: Record<string, ScreenBox> | undefined;
-    if (partRefs) {
-      parts = {};
-      for (const [partId, ref] of Object.entries(partRefs)) {
-        if (!ref.current) continue;
-        ref.current.updateWorldMatrix(true, true);
-        const pBox = new THREE.Box3().setFromObject(ref.current);
-        const pScreen = projectBox3ToScreen(pBox, camera, size.width, size.height);
-        if (pScreen) parts[partId] = pScreen;
+      let parts: Record<string, ScreenBox> | undefined;
+      if (partRefs) {
+        parts = {};
+        for (const [partId, ref] of Object.entries(partRefs)) {
+          if (!ref.current) continue;
+          ref.current.updateWorldMatrix(true, true);
+          const pBox = new THREE.Box3().setFromObject(ref.current);
+          const pScreen = projectBox3ToScreen(pBox, camera, size.width, size.height);
+          if (pScreen) parts[partId] = pScreen;
+        }
       }
-    }
 
-    telemetry.reportEntity({ id, role, bbox, parts, partStates, geometry });
+      telemetry.reportEntity({ id, role, bbox, parts, partStates, geometry });
+    };
+    if (groupRef.current) {
+      groupRef.current.userData.telemetryResample = sampleAndReport;
+    }
+    sampleAndReport();
   });
 
-  return <group ref={groupRef}>{children}</group>;
+  return (
+    <group ref={groupRef} userData={{ telemetryEntityId: id, telemetryRole: role }}>
+      {children}
+    </group>
+  );
 };
